@@ -7,6 +7,7 @@
   <a href="#sintomatico">Sintomáticos</a>
   <a href="#gel">Gel 40 %</a>
   <a href="#glucosa-iv">Glucosa IV</a>
+  <a href="#preparacion">Preparación SG</a>
   <a href="#controles">Controles</a>
   <a href="#destete">Destete</a>
   <a href="#persistente">Persistente</a>
@@ -117,7 +118,7 @@ Tremulación, irritabilidad, hipotonía, letargia, alteración de conciencia, ap
 
 ### Desde las 48 horas
 
-**Objetivo ≥60 mg/dL.** Una glucemia de **45–59 mg/dL** no constituye un resultado objetivo aunque esté por encima del umbral de gel del esquema «>24 h» del documento de referencia. Repetir/confirmar, comprobar ingesta y explorar persistencia o enfermedad de base.
+**Objetivo ≥60 mg/dL.** Una glucemia de **45–59 mg/dL** no constituye un resultado objetivo aunque esté por encima del umbral utilizado para administrar gel después de las primeras 24 h. Repetir/confirmar, comprobar ingesta y explorar persistencia o enfermedad de base.
 
 Si **<45 mg/dL**, realizar gel + toma si permanece estable; **escalar a IV** ante fracaso, recurrencia, síntomas o sospecha patológica. A partir de **72 h**, aplicar también el apartado de hipoglucemia persistente.
 
@@ -147,7 +148,7 @@ Si está clínicamente estable y tolera alimentación:
 
 En un RN con hipoglucemia grave mientras se obtiene la vía, considerar **glucagón 200 microgramos/kg (0,2 mg/kg) IM, máximo 1 mg por dosis**, como **medida temporal**, tras valoración médica y sin retrasar la perfusión IV. Precaución en prematuros marcados, CIR o con reservas de glucógeno insuficientes, donde puede resultar ineficaz. Comprobar de nuevo la glucemia y mantener los intentos de acceso venoso.
 
-**Dosis contrastada con guías neonatales externas**: el documento aportado indica un máximo de «1 g», incompatible con las monografías consultadas, que establecen **1 mg**.
+**Recordatorio de seguridad:** glucagón en **microgramos/kg**; dosis máxima **1 mg**, nunca gramos.
 
 <a id="gel"></a>
 ## 5. Gel de dextrosa al 40 %: dosis y administración
@@ -168,7 +169,7 @@ En un RN con hipoglucemia grave mientras se obtiene la vía, considerar **glucag
 | 3,5 kg | 1,75 mL | 17,5–35 mL |
 | 4,0 kg | 2,00 mL | 20–40 mL |
 
-**Control en 30–45 min.** El gel **no sustituye la alimentación ni el tratamiento IV** si está indicado. Si precisa dosis repetidas de forma consecutiva, no prolongar el tratamiento oral ante falta de respuesta: **3 intentos consecutivos** es el límite operativo del documento de base; su anexo también orienta a valorar IV si se requieren **≥3 geles consecutivos o 5 dosis en total**.
+**Control en 30–45 min.** El gel **no sustituye la alimentación ni el tratamiento IV** si está indicado. Si precisa dosis repetidas de forma consecutiva, no prolongar el tratamiento oral ante falta de respuesta: **3 intentos consecutivos** es el límite establecido en este esquema; ingresar y valorar glucosa IV si requiere **≥3 geles consecutivos o 5 dosis en total**.
 
 <a id="glucosa-iv"></a>
 ## 6. Glucosa intravenosa: bolos, perfusión y cálculo
@@ -182,7 +183,7 @@ Hipoglucemia sintomática importante, falta de respuesta a gel/tomas, cifras per
 - **Aporte IV general de partida:** **4–6 mg/kg/min**; en CIR/pequeño para edad gestacional, **5–7 mg/kg/min**.
 - En síntomas graves o glucemia **<25 mg/dL**: valorar bolo G10 % y continuar la perfusión inmediatamente.
 
-Estas franjas iniciales aparecen en distintos apartados del protocolo de referencia; escoger el aporte según estado clínico, edad y plan de fluidos.
+**Elegir la GIR inicial** según gravedad, edad posnatal, peso y volumen hídrico admisible; reajustarla con la glucemia de los 30–45 minutos.
 
 ### Bolo de rescate, si indicado
 
@@ -205,7 +206,7 @@ Estas franjas iniciales aparecen en distintos apartados del protocolo de referen
 
 **Comprobar el volumen diario total** antes de aumentar la velocidad: una GIR alta con SG10 % puede superar el aporte hídrico adecuado para las primeras horas de vida. Valorar concentración y acceso, sin forzar fluidoterapia excesiva.
 
-**Concentraciones máximas indicadas en el protocolo de origen:** SG **12,5 % por vía periférica** y **25 % por vía central**. Preparar mezclas según las condiciones de asepsia y Farmacia.
+**Vía de administración:** según el esquema utilizado aquí, SG de hasta **12,5 % por vía periférica** y hasta **25 % por vía central**. Usar bomba de infusión y vigilar extravasación.
 
 ### Si la glucemia no alcanza el objetivo
 
@@ -213,6 +214,27 @@ Estas franjas iniciales aparecen en distintos apartados del protocolo de referen
 2. Ajustar la **GIR** y repetir glucemia a los **30–45 min**.
 3. Evitar bolos repetidos como sustituto de una perfusión continua.
 4. Ante necesidad de aportes próximos o superiores a **12 mg/kg/min**, hipoglucemia recurrente o difícil control, **contactar con Neonatología/Endocrinología de referencia** para investigación y tratamiento específico.
+
+<a id="preparacion"></a>
+### Preparación de suero glucosado al 12 % a partir de SG10 % y SG50 %
+
+**Para obtener 40 mL de SG12 %:**
+
+1. Cargar **38 mL de suero glucosado al 10 %** en una jeringa o recipiente estéril adecuado.
+2. Añadir **2 mL de suero glucosado al 50 %**.
+3. Homogeneizar la solución. **Volumen final: 40 mL. Concentración final: glucosa al 12 %.**
+4. Etiquetar **«SG12 %»**, volumen final y fecha/hora de preparación. Administrar mediante bomba de infusión a la velocidad prescrita.
+
+| Volumen final de SG12 % | SG10 % | SG50 % |
+|---|---:|---:|
+| **20 mL** | 19 mL | 1 mL |
+| **40 mL** | 38 mL | 2 mL |
+| **60 mL** | 57 mL | 3 mL |
+| **100 mL** | 95 mL | 5 mL |
+
+**Regla rápida:** para preparar SG12 %, el **95 % del volumen final es SG10 %** y el **5 % es SG50 %**.
+
+**Comprobaciones antes de conectar:** concentración y volumen finales, preparación aséptica, tipo de acceso venoso y velocidad en mL/h. **SG12 % puede utilizarse por vía periférica** dentro del límite de **12,5 %** recogido en este protocolo; vigilar el lugar de infusión y el balance hídrico.
 
 <a id="controles"></a>
 ## 7. Controles durante el tratamiento
@@ -285,13 +307,6 @@ Sospechar patología subyacente cuando la hipoglucemia **persiste más de 72 h**
 - **Leve, 40–50 mg/dL:** gel **0,5 mL/kg + toma** → control a **30–45 min** → si no corrige, **SG IV**.
 - **<40 mg/dL o síntomas graves:** **ingreso + SG IV**; valorar bolo **G10 % 2 mL/kg** en clínica grave o <25 mg/dL.
 - **Refractario o GIR ≥12:** solicitar valoración especializada.
-
-<a id="preparacion"></a>
-### Preparación de una concentración de glucosa no comercial
-
-El documento aportado utiliza la **regla de mezclas de dos soluciones**. Ejemplo mostrado: para preparar **40 mL de SG12 %** a partir de SG10 % y SG50 %, mezclar **38 mL de SG10 % + 2 mL de SG50 %** (comprobar concentración, técnica de preparación y compatibilidad).
-
-**Esta preparación es un ejemplo de cálculo, no una indicación para mezclar sueros a pie de incubadora sin el procedimiento de Farmacia.**
 
 <a id="bibliografia"></a>
 ## 11. Bibliografía
