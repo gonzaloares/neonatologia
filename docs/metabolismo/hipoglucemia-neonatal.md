@@ -143,6 +143,12 @@ Si está clínicamente estable y tolera alimentación:
 
 **No administrar bolos IV de forma rutinaria al RN asintomático o con síntomas leves.**
 
+### Si no se consigue acceso intravenoso inmediato
+
+En un RN con hipoglucemia grave mientras se obtiene la vía, considerar **glucagón 200 microgramos/kg (0,2 mg/kg) IM, máximo 1 mg por dosis**, como **medida temporal**, tras valoración médica y sin retrasar la perfusión IV. Precaución en prematuros marcados, CIR o con reservas de glucógeno insuficientes, donde puede resultar ineficaz. Comprobar de nuevo la glucemia y mantener los intentos de acceso venoso.
+
+**Dosis contrastada con guías neonatales externas**: el documento aportado indica un máximo de «1 g», incompatible con las monografías consultadas, que establecen **1 mg**.
+
 <a id="gel"></a>
 ## 5. Gel de dextrosa al 40 %: dosis y administración
 
@@ -296,3 +302,6 @@ El documento aportado utiliza la **regla de mezclas de dos soluciones**. Ejemplo
 4. **Rozance PJ.** Management and outcome of neonatal hypoglycemia. *UpToDate*. Consultado en el documento de origen: 11/02/2025.
 5. **Roberts L, Lin L, Alsweiler J, Edwards T, Liu G, Harding JE.** Oral dextrose gel to prevent hypoglycaemia in at-risk neonates. *Cochrane Database of Systematic Reviews*. 2023;11:CD012152. [doi:10.1002/14651858.CD012152.pub4](https://doi.org/10.1002/14651858.CD012152.pub4).
 6. **Moro M, Vento M, Iriondo M.** Alteraciones de la glucosa. *De guardia en Neonatología*, 4.ª edición. Editorial Médica Panamericana.
+7. **Safer Care Victoria.** [Hypoglycaemia in neonates](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/hypoglycaemia-in-neonates). Referencia complementaria para la dosis IM de glucagón y sus limitaciones.
+8. **Australasian Neonatal Medicines Formulary / ANMF.** [Glucagon — Standard Concentration (Newborn Use Only)](https://www.anmfonline.org/wp-content/uploads/2026/02/Glucagon-Standard-concentration_ANMFv1.1_20260416-1.pdf). Referencia complementaria para confirmar **200 microgramos/kg/dosis, máximo 1 mg**.
+
