@@ -111,7 +111,7 @@
 .md-typeset h2 { margin-top: 2.2rem; padding-top: .25rem; font-weight: 720; border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: .35rem; }
 .md-typeset h3 { font-weight: 700; }
 /* Tablas clínicas: usamos el contenedor nativo de Material for MkDocs.
-   Esto evita contenedores de scroll anidados y permite sticky fiable en móvil. */
+   Esto evita contenedores de scroll anidados y permite desplazar toda la tabla. */
 
 .md-typeset__scrollwrap {
   width: 100%;
@@ -193,27 +193,7 @@
   color: var(--md-primary-fg-color--dark);
 }
 
-/* Primera columna fija mientras se desplaza horizontalmente */
-.md-typeset .md-typeset__table table:not([class]) th:first-child,
-.md-typeset .md-typeset__table table:not([class]) td:first-child {
-  position: sticky;
-  left: 0;
-  z-index: 2;
-  background: var(--md-default-bg-color);
-  background-clip: padding-box;
-  border-right: 2px solid color-mix(in srgb, var(--md-primary-fg-color) 24%, transparent);
-  box-shadow: 0.45rem 0 0.7rem -0.62rem rgba(0, 0, 0, 0.45);
-}
-
-.md-typeset .md-typeset__table table:not([class]) thead th:first-child {
-  z-index: 3;
-  background: color-mix(in srgb, var(--md-primary-fg-color) 10%, var(--md-default-bg-color));
-}
-
-.md-typeset .md-typeset__table table:not([class]) tbody tr:nth-child(even) td:first-child {
-  background: color-mix(in srgb, var(--md-primary-fg-color) 2.5%, var(--md-default-bg-color));
-}
-
+/* Todas las columnas se desplazan juntas en cualquier dispositivo. */
 @media (hover: hover) {
   .md-typeset .md-typeset__table table:not([class]) tbody tr:hover td {
     background: color-mix(in srgb, var(--md-primary-fg-color) 6%, var(--md-default-bg-color));
@@ -229,7 +209,7 @@
    - las tablas de 2 columnas deben caber completas en pantalla;
    - las tablas de 3+ columnas mantienen scroll horizontal de toda la tabla. */
 @media screen and (max-width: 44.984375em) {
-  /* En móvil ninguna primera columna queda sticky. */
+  /* Ajuste de anchura y texto de la primera columna en móvil. */
   .md-typeset .md-typeset__table table:not([class]) th:first-child,
   .md-typeset .md-typeset__table table:not([class]) td:first-child {
     position: static;
