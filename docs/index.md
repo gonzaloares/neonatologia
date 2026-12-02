@@ -19,3 +19,11 @@ El PDF se genera automáticamente a partir de los protocolos cada vez que se act
 - [Hipoglucemia neonatal](metabolismo/hipoglucemia-neonatal.md)
 
 </div>
+
+### Ictericia y hematología
+
+<div class="protocol-index" markdown="1">
+
+- [Hiperbilirrubinemia neonatal](hematologia/hiperbilirrubinemia-neonatal.md)
+
+</div>

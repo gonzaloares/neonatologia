@@ -22,6 +22,9 @@ nav:
   - Endocrino-metabólico:
       - metabolismo/index.md
       - Hipoglucemia neonatal: metabolismo/hipoglucemia-neonatal.md
+  - Ictericia y hematología:
+      - hematologia/index.md
+      - Hiperbilirrubinemia neonatal: hematologia/hiperbilirrubinemia-neonatal.md
 
 # Las áreas sin protocolos no se publican ni aparecen en el buscador.
 # Retirar la exclusión de cada índice al incorporar su primer capítulo.
@@ -31,7 +34,6 @@ exclude_docs: |
   /respiratorio/index.md
   /infeccioso/index.md
   /nutricion/index.md
-  /hematologia/index.md
   /neurologia/index.md
   /cardiologia/index.md
   /prematuridad/index.md

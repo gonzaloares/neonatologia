@@ -1,4 +1,7 @@
 # Ictericia y hematología
 
-Hiperbilirrubinemia, anemia, poliglobulia, trombocitopenia y hemoterapia.
+<div class="protocol-index" markdown="1">
 
+- [Hiperbilirrubinemia neonatal](hiperbilirrubinemia-neonatal.md)
+
+</div>
