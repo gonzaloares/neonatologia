@@ -91,6 +91,29 @@ En la primera extracción sérica, determinar bilirrubina total y directa. Si la
 <a id="umbrales"></a>
 ## 4. Umbrales de fototerapia y exanguinotransfusión
 
+### Curvas de fototerapia y exanguinotransfusión
+
+Seleccionar la curva según edad gestacional y factores adicionales de neurotoxicidad. Para exanguinotransfusión, usar la gráfica con factores adicionales también si la BST asciende pese a fototerapia intensiva.
+
+#### Fototerapia: sin factores adicionales de neurotoxicidad
+
+[![Fototerapia — Sin factores adicionales de neurotoxicidad](../assets/curvas/fototerapia-sin-riesgo.svg)](../assets/curvas/fototerapia-sin-riesgo.svg)
+
+#### Fototerapia: con uno o más factores adicionales de neurotoxicidad
+
+[![Fototerapia — Con uno o más factores adicionales de neurotoxicidad](../assets/curvas/fototerapia-con-riesgo.svg)](../assets/curvas/fototerapia-con-riesgo.svg)
+
+#### Exanguinotransfusión: sin factores adicionales de neurotoxicidad
+
+[![Exanguinotransfusión — Sin factores adicionales de neurotoxicidad](../assets/curvas/exanguinotransfusion-sin-riesgo.svg)](../assets/curvas/exanguinotransfusion-sin-riesgo.svg)
+
+#### Exanguinotransfusión: con uno o más factores adicionales de neurotoxicidad
+
+[![Exanguinotransfusión — Con uno o más factores adicionales de neurotoxicidad](../assets/curvas/exanguinotransfusion-con-riesgo.svg)](../assets/curvas/exanguinotransfusion-con-riesgo.svg)
+
+
+**Lectura de las curvas:** pulsar sobre la imagen para ampliarla. Los trazados unen valores tabulados a las 0, 12, 24, 36, 48, 60, 72, 84, 96, 168, 240 y 336 horas. Confirmar el umbral exacto por hora de vida con la calculadora o las tablas horarias. En las curvas de exanguinotransfusión, el tramo punteado de las primeras 24 h indica mayor incertidumbre clínica.
+
 <div class="clinical-card" markdown="1">
 
 ### Consulta interactiva de curvas
@@ -109,7 +132,7 @@ Introducir semanas completas de gestación, horas de vida en el momento de la ex
   <p><small>Requiere conexión a internet. Envía únicamente los parámetros clínicos introducidos, sin identificadores. Si la BST aumenta pese a FT intensiva, consultar también el umbral de ET con riesgo adicional.</small></p>
 </form>
 
-**Acceso alternativo:** [Calculadora de bilirrubina y curvas horarias](https://www.peditools.org/bili2022/index.php). [Guía con figuras y tablas numéricas suplementarias](https://doi.org/10.1542/peds.2022-058859). Si no hay conexión, utilizar las tablas horarias impresas de la guía; no estimar valores por interpolación visual para decidir una ET.
+**Acceso alternativo:** [Calculadora de bilirrubina y curvas horarias](https://www.peditools.org/bili2022/index.php). [Guía con figuras y tablas numéricas suplementarias](https://doi.org/10.1542/peds.2022-058859). Si no hay conexión, utilizar las tablas horarias impresas de la guía para confirmar el umbral exacto.
 
 ### Interpretación
 
