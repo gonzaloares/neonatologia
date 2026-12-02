@@ -27,3 +27,11 @@ El PDF se genera automáticamente a partir de los protocolos cada vez que se act
 - [Hiperbilirrubinemia neonatal](hematologia/hiperbilirrubinemia-neonatal.md)
 
 </div>
+
+### Infeccioso
+
+<div class="protocol-index" markdown="1">
+
+- [Riesgo infeccioso y sepsis neonatal vertical](infeccioso/riesgo-infeccioso-sepsis-vertical.md)
+
+</div>

@@ -1,4 +1,7 @@
 # Infeccioso
 
-Riesgo de sepsis vertical, infección neonatal y prevención.
+<div class="protocol-index" markdown="1">
 
+- [Riesgo infeccioso y sepsis neonatal vertical](riesgo-infeccioso-sepsis-vertical.md)
+
+</div>

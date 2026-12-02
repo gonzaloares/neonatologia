@@ -25,6 +25,9 @@ nav:
   - Ictericia y hematología:
       - hematologia/index.md
       - Hiperbilirrubinemia neonatal: hematologia/hiperbilirrubinemia-neonatal.md
+  - Infeccioso:
+      - infeccioso/index.md
+      - Riesgo infeccioso y sepsis neonatal vertical: infeccioso/riesgo-infeccioso-sepsis-vertical.md
 
 # Las áreas sin protocolos no se publican ni aparecen en el buscador.
 # Retirar la exclusión de cada índice al incorporar su primer capítulo.
@@ -32,7 +35,6 @@ exclude_docs: |
   /sala-partos/index.md
   /recien-nacido-sano/index.md
   /respiratorio/index.md
-  /infeccioso/index.md
   /nutricion/index.md
   /neurologia/index.md
   /cardiologia/index.md
