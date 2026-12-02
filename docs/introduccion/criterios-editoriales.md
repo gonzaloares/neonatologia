@@ -37,6 +37,8 @@ Las recomendaciones de primera pantalla deberán ser útiles sin depender de una
 
 **Índice progresivo:** publicar únicamente protocolos con contenido clínico desarrollado. Cada nuevo capítulo debe incorporarse al índice de inicio, a la navegación de MkDocs y al índice de su área; crear o activar el área solo cuando contenga al menos un protocolo. No mostrar categorías vacías, títulos de capítulos futuros ni marcadores de contenido pendiente. El manual PDF debe incluir exclusivamente los capítulos clínicos publicados en la navegación. Los criterios editoriales y las páginas de trabajo se conservan en el repositorio, fuera de la navegación asistencial.
 
+**Indicaciones explícitas:** evitar instrucciones aisladas como «realizar cuando esté indicado», «según proceda» o «si precisa». Especificar los criterios clínicos, analíticos y temporales que determinan la actuación, las situaciones en que no se indica y las contraindicaciones o motivos de aplazamiento relevantes. Si el detalle está en otro apartado, enlazarlo e incluir los criterios esenciales en la actuación inmediata. No imponer umbrales numéricos sin respaldo científico.
+
 ## Seguridad farmacológica
 
 Comprobar independientemente indicación, peso, edad gestacional y posnatal, dosis, intervalo, vía, concentración final, diluyente, velocidad, máximos, compatibilidades y ajustes según función renal cuando aplique.

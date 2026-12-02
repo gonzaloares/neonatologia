@@ -27,9 +27,9 @@
 
 <div class="clinical-card clinical-card-danger" markdown="1">
 
-**RN con sospecha de sepsis:** valorar ABC, monitorización cardiorrespiratoria, saturación, temperatura, perfusión, tensión arterial y glucemia. Obtener acceso vascular y hemocultivo de **al menos 1 mL** antes de iniciar antibióticos. Realizar punción lumbar cuando esté indicada y el RN esté estable. **Iniciar ampicilina + gentamicina IV en la primera hora desde la decisión de tratar**, sin esperar resultados de laboratorio ni retrasar el tratamiento por la punción lumbar.
+**RN con sospecha de sepsis:** valorar ABC, monitorización cardiorrespiratoria, saturación, temperatura, perfusión, tensión arterial y glucemia. Obtener acceso vascular y hemocultivo de **al menos 1 mL** antes de iniciar antibióticos. Realizar punción lumbar ante alta sospecha de sepsis (afectación sistémica importante), signos de meningitis o bacteriemia confirmada, si el RN está estable (ver apartado 6). **Iniciar ampicilina + gentamicina IV en la primera hora desde la decisión de tratar**, sin esperar resultados de laboratorio ni retrasar el tratamiento por la punción lumbar.
 
-Si existe shock, insuficiencia respiratoria grave, convulsiones u otra disfunción orgánica, estabilizar y activar traslado a UCIN.
+Si hay sospecha de meningitis, iniciar pauta meníngea del apartado 7 en lugar de la pauta habitual. Si existe shock, insuficiencia respiratoria grave, convulsiones u otra disfunción orgánica, estabilizar y activar traslado a UCIN.
 
 </div>
 
@@ -166,13 +166,22 @@ Adecuar ingreso o traslado al nivel asistencial, edad gestacional, peso y necesi
 
 No iniciar ni prolongar antibióticos únicamente por alteraciones aisladas o seriadas de PCR, PCT o hemograma. La negatividad de reactantes iniciales no debe retrasar tratamiento si existe sospecha clínica.
 
-### Punción lumbar
+### Punción lumbar: indicaciones y contraindicaciones
 
-Realizar ante alta sospecha de sepsis, clínica de meningitis o hemocultivo positivo (excepto contaminantes probables), preferentemente antes de antibióticos si es seguro.
+| Situación clínica | Actuación |
+|---|---|
+| Alta sospecha de sepsis: mal estado general con signos sistémicos persistentes, shock o disfunción orgánica atribuible a infección | Realizar PL tan pronto como sea seguro |
+| Sospecha de meningitis: convulsiones, alteración del nivel de conciencia, letargia marcada, fontanela abombada o irritabilidad neurológica inexplicada | Realizar PL y comenzar antibioterapia a dosis meníngeas |
+| Hemocultivo positivo para un patógeno (p. ej., EGB, E. coli, Listeria), aunque el RN haya mejorado | Realizar PL si no se obtuvo al inicio |
+| Mala respuesta clínica al tratamiento antibiótico o empeoramiento sin otra explicación | Reevaluar foco y realizar PL si persiste sospecha infecciosa |
+| RN asintomático con factores de riesgo, o clínica transitoria resuelta con baja sospecha de infección | No realizar PL de rutina |
+| Alteración aislada de reactantes de fase aguda | No constituye indicación por sí sola |
 
-Solicitar celularidad y fórmula, glucosa (con glucemia simultánea), proteínas, Gram y cultivo; pruebas moleculares según sospecha. Diferir si existe inestabilidad respiratoria o hemodinámica, convulsiones no controladas, riesgo hemorrágico u otra contraindicación. No retrasar el antibiótico; realizarla tras estabilización.
+**Momento:** preferiblemente antes de la primera dosis de antibiótico, siempre que sea seguro y no retrase el inicio del tratamiento. Si no puede realizarse inicialmente, obtener hemocultivo, iniciar tratamiento y realizar PL lo antes posible tras estabilización. No esperar al resultado del hemocultivo si ya hay alta sospecha clínica de meningitis.
 
-Ante sospecha de meningitis, utilizar desde el inicio una pauta con adecuada penetración en LCR.
+**Diferir PL** ante compromiso de vía aérea, insuficiencia respiratoria no estabilizada, shock, convulsiones no controladas o riesgo hemorrágico significativo. No realizar si hay infección en el punto de punción, púrpura extensa o rápidamente progresiva, o sospecha de hipertensión intracraneal por lesión ocupante de espacio; reevaluar con UCIN. Ante sospecha de meningitis y PL diferida, iniciar desde el principio cobertura meníngea (apartado 7).
+
+**Muestras de LCR:** celularidad y fórmula, proteínas, glucosa con glucemia obtenida inmediatamente antes, Gram, cultivo y PCR molecular según sospecha y disponibilidad. Interpretar según edad gestacional y posnatal, y tratamiento antibiótico previo.
 
 <a id="antibioticos"></a>
 ## 7. Antibioterapia empírica
@@ -266,7 +275,7 @@ Reducir al antibiótico de menor espectro activo según aislamiento y antibiogra
 | Meningitis por gramnegativos | Al menos 21 días y valorar completar 14 días desde esterilización del LCR |
 | Cultivo negativo, sospecha clínica persistente y fundada sin otro diagnóstico | Reevaluar diariamente; si se decide tratar sepsis clínica, curso orientativo de 5 días, individualizado |
 
-Los focos profundos, bacteriemia persistente, complicaciones o mala evolución requieren tratamiento específico más prolongado. No prolongar por una PCR elevada sin otros datos de infección. Ante hemocultivo positivo, revisar necesidad de nuevo hemocultivo y punción lumbar.
+Los focos profundos, bacteriemia persistente, complicaciones o mala evolución requieren tratamiento específico más prolongado. No prolongar por una PCR elevada sin otros datos de infección. Ante hemocultivo positivo para un patógeno, realizar punción lumbar si no se obtuvo al inicio y es seguro; valorar hemocultivo de control según microorganismo y evolución.
 
 <a id="traslado"></a>
 ## 10. Criterios de traslado y alta
