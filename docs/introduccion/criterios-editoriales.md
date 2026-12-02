@@ -31,7 +31,7 @@ Utilizar **encabezados de nivel 2 numerados** y enlaces internos en un elemento 
 
 Preferir tablas breves, pasos numerados, criterios explícitos y algoritmos de lectura vertical compatibles con móvil. Distinguir claramente las circunstancias en las que no se debe aplicar una pauta.
 
-**Tablas:** no fijar la primera columna ni ninguna otra columna mediante posicionamiento sticky, en ordenador, tableta o móvil. Las tablas de dos columnas deben adaptarse al ancho disponible y permitir el ajuste del texto; las tablas más anchas deben desplazarse horizontalmente en bloque, sin columnas inmóviles que oculten contenido. Aplicar esta regla a todos los capítulos y comprobar la legibilidad en pantallas pequeñas.
+**Tablas:** no fijar la primera columna ni ninguna otra columna mediante posicionamiento sticky, en ordenador, tableta o móvil. Las tablas de dos columnas deben adaptarse al ancho disponible mediante distribución flexible según el contenido, sin imponer anchos que partan los nombres de fármacos o términos clínicos. Permitir saltos de línea entre palabras, nunca dentro de ellas; evitar cortes arbitrarios y guiones automáticos. Si el ancho intrínseco de las columnas supera la pantalla, permitir el desplazamiento horizontal de toda la tabla. Las tablas más anchas deben desplazarse horizontalmente en bloque, sin columnas inmóviles que oculten contenido. Aplicar esta regla a todos los capítulos y comprobar la legibilidad en pantallas pequeñas.
 
 Las recomendaciones de primera pantalla deberán ser útiles sin depender de una calculadora o de un enlace externo. Las funciones interactivas solo complementarán las instrucciones verificadas.
 

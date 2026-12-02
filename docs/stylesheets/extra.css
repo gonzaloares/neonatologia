@@ -50,7 +50,7 @@
   box-shadow: 0 2px 12px #174b831e;
 }
 .md-typeset td,
-.md-typeset th { overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.md-typeset th { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .pwa-install-panel,
 .pwa-status-panel {
   padding: .75rem 1rem;
@@ -205,45 +205,40 @@
 }
 
 /* Tablas en móvil:
-   - nunca fijar la primera columna;
-   - las tablas de 2 columnas deben caber completas en pantalla;
-   - las tablas de 3+ columnas mantienen scroll horizontal de toda la tabla. */
+   - sin columnas fijas ni palabras partidas;
+   - dos columnas: anchura flexible según el contenido;
+   - si las palabras no caben, desplazar toda la tabla. */
 @media screen and (max-width: 44.984375em) {
-  /* Ajuste de anchura y texto de la primera columna en móvil. */
+  .md-typeset .md-typeset__table table:not([class]) th,
+  .md-typeset .md-typeset__table table:not([class]) td {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    padding: .55rem .5rem;
+  }
+
   .md-typeset .md-typeset__table table:not([class]) th:first-child,
   .md-typeset .md-typeset__table table:not([class]) td:first-child {
     position: static;
     left: auto;
     z-index: auto;
-    max-width: 11rem;
-    white-space: normal;
-    overflow-wrap: anywhere;
+    max-width: none;
     box-shadow: none;
   }
 
-  /* Tablas exactamente de 2 columnas: ajustar al ancho de pantalla. */
+  /* Las dos columnas se ajustan por su anchura intrínseca. El algoritmo
+     automático de tablas conserva la palabra más larga de cada columna. */
   .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) {
     width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    table-layout: fixed;
-  }
-
-  .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) th,
-  .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) td {
-    white-space: normal;
-    overflow-wrap: anywhere;
+    min-width: 100%;
+    max-width: none;
+    table-layout: auto;
   }
 
   .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) th:first-child,
   .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) td:first-child {
-    width: 45%;
-    max-width: none;
-  }
-
-  .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) th:nth-child(2),
-  .md-typeset .md-typeset__table table:not([class]):has(th:nth-child(2)):not(:has(th:nth-child(3))) td:nth-child(2) {
-    width: 55%;
+    width: 35%;
   }
 
   /* Las tablas con más columnas conservan un ancho útil y se desplazan completas. */
@@ -259,19 +254,19 @@
     min-width: 48rem;
   }
 
-  /* Escalas clínicas de 2 columnas: puntos compactos. */
+  /* Escalas de dos columnas: puntuación compacta y rótulos sin cortes. */
   .md-typeset .score-table .md-typeset__table {
     display: block;
     width: 100%;
-    min-width: 0;
-    max-width: 100%;
+    min-width: 100%;
+    max-width: none;
   }
 
   .md-typeset .score-table .md-typeset__table table:not([class]) {
     width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    table-layout: fixed;
+    min-width: 100%;
+    max-width: none;
+    table-layout: auto;
   }
 
   .md-typeset .score-table .md-typeset__table table:not([class]) th:first-child,
@@ -280,7 +275,9 @@
     width: auto;
     max-width: none;
     white-space: normal;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
     box-shadow: none;
   }
 
