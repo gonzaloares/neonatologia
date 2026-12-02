@@ -45,13 +45,13 @@ Cada ficha indicará el seguimiento concreto y las condiciones que obligan a ree
 
 ## Control documental
 
-Antes de considerar una ficha vigente se exige revisión clínica local, responsable identificado, fecha y bibliografía contrastada. Las discrepancias entre guías deben explicarse brevemente en notas complementarias, sin generar órdenes contradictorias.
+Antes de considerar una ficha vigente se exige revisión clínica local, responsable identificado, fecha y bibliografía contrastada. Resolver las discrepancias y lagunas mediante revisión de la evidencia y formular una pauta operativa única, concreta y coherente. Evitar comentarios sobre el proceso de redacción, atribuciones a sociedades científicas dentro de las instrucciones clínicas y expresiones como «adaptación propuesta» o «no especificado en la fuente». Recoger las fuentes en la bibliografía y comunicar las decisiones clínicas relevantes al revisor fuera del cuerpo asistencial. No inventar pautas ni omitir advertencias de seguridad que cambien la conducta.
 
 El historial de Git no sustituye la aprobación asistencial. No publicar datos personales de pacientes ni circuitos institucionales confidenciales.
 
 ## Fuentes prioritarias
 
-- [SENeo: publicaciones y recomendaciones](https://seneo.es/publicaciones).
+- Protocolos de la Sociedad Española de Neonatología 2023: punto de partida obligatorio de cada capítulo. [SENeo: publicaciones y recomendaciones](https://seneo.es/publicaciones).
 - [Guía española de estabilización y reanimación neonatal 2026](https://www.sciencedirect.com/science/article/pii/S1695403326000123).
 - Otras guías nacionales e internacionales actualizadas, contrastadas y adaptadas a las condiciones reales del centro.
 
