@@ -211,9 +211,9 @@ Pauta para RN en primeras 72 h, función renal conservada y sin meningitis. Si c
 
 ### Sospecha de meningitis o infección grave por gramnegativos
 
-Ampicilina a dosis meníngea **100 mg/kg/dosis IV cada 8 h** en la primera semana de vida, asociada a un antibiótico con penetración en LCR y cobertura gramnegativa (habitualmente cefotaxima). Contactar con UCIN y ajustar la pauta de cefotaxima a edad gestacional, edad posnatal y función renal. No utilizar gentamicina como única cobertura gramnegativa en meningitis.
+Ante sospecha de meningitis neonatal, iniciar **ampicilina a dosis meníngea (100 mg/kg/dosis IV cada 8 h durante la primera semana de vida) + cefotaxima IV**, sin demorar la primera dosis por consultas o traslado. Ajustar la posología de cefotaxima a la edad gestacional, edad posnatal y función renal. No utilizar gentamicina como única cobertura gramnegativa en meningitis.
 
-No utilizar cefotaxima ni carbapenémicos de rutina en sepsis vertical sin meningitis. Considerar ampliación ante aislamiento gramnegativo, shock o deterioro pese al tratamiento inicial, según microbiología y UCIN de referencia.
+En sepsis vertical sin sospecha de meningitis, mantener ampicilina + gentamicina como pauta empírica habitual. Ante shock de probable origen infeccioso, deterioro clínico pese al tratamiento inicial o aislamiento de un gramnegativo que requiera ampliación de cobertura, reevaluar y administrar cefotaxima si resulta adecuada según el microorganismo y su sensibilidad. Reservar los carbapenémicos para indicaciones microbiológicas o epidemiológicas específicas.
 
 <a id="dosis"></a>
 ## 8. Calculadora de dosis iniciales
