@@ -17,7 +17,7 @@
 
 <div class="protocol-intro" markdown="1">
 
-**Fuente principal: SENeo 2023, capítulo 3.35.** Algoritmo terapéutico para RN **≥35 semanas**; no extrapolar al prematuro de menor edad gestacional.
+**Ámbito:** RN **≥35 semanas**. En prematuros de menor edad gestacional, individualizar el tratamiento.
 
 Decidir según **síntomas, horas de vida y glucemia**. Objetivo ≥50 mg/dL durante las primeras 48 h; >60 mg/dL después. El umbral para intervenir no equivale al objetivo terapéutico.
 
@@ -42,7 +42,7 @@ Decidir según **síntomas, horas de vida y glucemia**. Objetivo ≥50 mg/dL dur
 
 **Tratamiento oral:** gel de dextrosa 40 % **0,5 mL/kg** + toma supervisada de leche. Reevaluar a los **30–45 min de terminar la toma**. Si aparece clínica, pasar al manejo sintomático.
 
-Desde las 48 h, reevaluar los valores que no alcancen el objetivo >60 mg/dL y valorar estudio de persistencia. El capítulo recomienda gel en las primeras 48 h; no extrapolar su algoritmo sin valoración.
+Desde las 48 h, si la glucemia es ≤60 mg/dL, comprobar ingesta, repetir o confirmar la glucemia y valorar estudio etiológico si persiste. Individualizar el tratamiento según gravedad y respuesta.
 
 <a id="objetivos"></a>
 ## 2. Definición y objetivos
@@ -83,7 +83,7 @@ Controlar exclusivamente a RN con factores de riesgo o síntomas compatibles. No
 
 Confirmar valores bajos mediante glucosa plasmática de laboratorio antes del tratamiento si es posible, **sin retrasarlo**.
 
-**Nota de adaptación:** el texto SENeo también menciona iniciar el control a partir de las 2 h y su tabla permite suspender controles después de 24 h con valores ≥45 mg/dL. Se prioriza aquí el control posprandial de la tabla y la vigilancia de 24–48 h descrita en el texto, con cumplimiento de los objetivos por edad.
+Finalizar los controles cuando se haya completado el periodo de vigilancia indicado, con alimentación eficaz y glucemias pretoma estables en objetivo.
 
 <a id="asintomatico"></a>
 ## 4. Hipoglucemia asintomática
@@ -97,15 +97,14 @@ Por debajo del umbral correspondiente a la edad: gel 40 % + toma supervisada (ap
 | 0–4 h | >40 | Alimentación frecuente y controles pretoma |
 | 4–24 h | <35 | Iniciar glucosa IV |
 | 4–24 h | 35–40 | Repetir gel + toma; si persiste <40, iniciar IV |
+| 4–24 h | 41–45 | Reforzar alimentación, repetir glucemia a los 30–45 min; si persiste baja, valorar glucosa IV según evolución |
 | 4–24 h | >45 | Alimentación frecuente y controles pretoma |
 | 24–48 h | <45 | Repetir gel + toma; si persiste <45, iniciar IV |
 | 24–48 h | ≥45 | Alimentación y controles hasta estabilidad en objetivo |
 
-**Intervalo 41–45 mg/dL entre 4–24 h:** no especificado en la tabla SENeo. Adaptación propuesta: reevaluar ingesta, mantener vigilancia estrecha y repetir glucemia; no considerar alcanzado el objetivo.
+**Escalada a glucosa IV:** si persiste glucemia <40 mg/dL durante las primeras 24 h o <45 mg/dL entre las 24 y 48 h tras tres tomas o cinco dosis de gel, valorar ingreso e iniciar perfusión IV según respuesta. Iniciar antes si cumple los criterios de tratamiento IV de la tabla o aparece clínica.
 
-La SENeo indica considerar glucosa IV si persisten valores <40–45 mg/dL tras tres tomas o cinco dosis de gel. No esperar a ese límite cuando ya existan criterios de tratamiento IV.
-
-Si la glucemia supera el umbral inicial de intervención, continuar alimentación y controles según edad y evolución; no dar por alcanzado el objetivo terapéutico por ese solo hecho.
+Mantener alimentación y controles pretoma hasta alcanzar los objetivos glucémicos por edad.
 
 <a id="sintomatico"></a>
 ## 5. Hipoglucemia sintomática
@@ -145,7 +144,7 @@ No utilizar como profilaxis sin hipoglucemia documentada ni como sustituto del t
 <a id="iv"></a>
 ## 7. Glucosa intravenosa: tratamiento y controles
 
-| Parámetro | Pauta SENeo |
+| Parámetro | Pauta |
 |---|---|
 | Bolo (hipoglucemia con clínica grave) | SG10 % 2 mL/kg en 5–15 min |
 | Asintomático / clínica leve que requiere IV | Perfusión continua, sin bolo de rutina |
@@ -171,7 +170,7 @@ Continuar alimentación enteral si es segura. Comprobar vía, bomba, concentraci
 
 ### Retirada de la perfusión
 
-Con ingesta eficaz y glucemias estables en objetivo, reducir progresivamente el aporte IV con controles tras cada ajuste y antes de las tomas. Si reaparece hipoglucemia, restablecer el último aporte eficaz y reevaluar. El capítulo SENeo no fija un porcentaje ni intervalo concreto de destete; no se establece una pauta local automática.
+Con ingesta eficaz y glucemias estables en objetivo, reducir progresivamente el aporte IV con controles tras cada ajuste y antes de las tomas. Si reaparece hipoglucemia, restablecer el último aporte eficaz y reevaluar. Controlar glucemia a los 30–45 minutos de cada reducción y antes de la siguiente toma; continuar el descenso solo si permanece en objetivo.
 
 <a id="calculadora"></a>
 ## 8. Calculadora de aportes de glucosa
@@ -259,7 +258,7 @@ Estudio etiológico ante:
 
 ### Muestra crítica
 
-Durante el episodio y antes de corregirlo si es posible, sin demorar el tratamiento. SENeo: glucemia plasmática <50 mg/dL o capilar <40 mg/dL.
+Durante el episodio y antes de corregirlo si es posible, sin demorar el tratamiento. Obtener la muestra con glucemia plasmática <50 mg/dL o capilar <40 mg/dL.
 
 | Pruebas iniciales | Determinaciones hormonales |
 |---|---|
@@ -274,23 +273,23 @@ La evaluación etiológica de formas persistentes se interpreta tras las 72 h (e
 | Acidemia y lactato elevado | Defecto de gluconeogénesis |
 | Acidemia y cetonas elevadas | Glucogenosis, déficit de GH o cortisol |
 
-### Adaptación a unidad IIB
+### Criterios de consulta y traslado
 
-- GIR >8 mg/kg/min para mantener normoglucemia: considerar hiperinsulinismo y consulta precoz (consenso internacional 2024).
+- GIR >8 mg/kg/min para mantener normoglucemia: considerar hiperinsulinismo y solicitar valoración especializada precoz.
 - GIR ≥12 mg/kg/min, refractariedad, necesidad de tratamiento especializado o soporte no disponible: contactar con centro de referencia para estabilización y traslado según circuito local.
 
 ### Tratamiento especializado
 
-La SENeo recoge estas opciones al superar 12 mg/kg/min, tras obtención de muestras diagnósticas:
+Ante hipoglucemia refractaria con aportes de 12 mg/kg/min, obtener muestras diagnósticas si procede y solicitar valoración especializada para decidir tratamiento:
 
 | Fármaco | Pauta de referencia |
 |---|---|
 | Glucagón | 20–30 microgramos/kg IM, SC o IV lenta en 1 min; máximo 1 mg en hipoglucemia aguda grave/refractaria |
 | Glucagón en perfusión | 10–20 microgramos/kg/h |
 | Diazóxido | 5–15 mg/kg/día; riesgo de retención hídrica e hipertensión pulmonar |
-| Hidrocortisona | SENeo: 2–6 mg/kg/día en 2–3 dosis durante 24–48 h; no usar empíricamente de rutina; reservar fundamentalmente para sospecha fundada de insuficiencia suprarrenal |
+| Hidrocortisona | No utilizar de forma empírica para la hipoglucemia refractaria ni para el hiperinsulinismo. Si existe sospecha fundada de insuficiencia suprarrenal, aplicar la pauta específica correspondiente. |
 
-Glucagón depende de reservas de glucógeno; la SENeo no lo recomienda en PEG/CIR ni prematuros. No utilizar estos fármacos como pauta automática: indicación y supervisión especializada, con vigilancia de efectos adversos. El consenso de hiperinsulinismo 2024 no recomienda glucocorticoides como tratamiento de esta enfermedad.
+El efecto del glucagón depende de las reservas hepáticas de glucógeno; evitar en PEG/CIR y prematuros. Tratamiento especializado con monitorización de efectos adversos.
 
 <a id="alta"></a>
 ## 11. Criterios de alta
@@ -306,4 +305,6 @@ Glucagón depende de reservas de glucógeno; la SENeo no lo recomienda en PEG/CI
 1. **Galve Pradel Z, Serrano Viñuales I, Subirón Ortego R.** Hipoglucemia neonatal transitoria y persistente. En: *Protocolos de la Sociedad Española de Neonatología*. SENeo; junio 2023. Capítulo 3.35, pp. 336–341; tabla 1 p. 337, figura 1 p. 338, tabla 2 p. 339. **Fuente principal.**
 2. De Leon DD et al. International Guidelines for the Diagnosis and Management of Hyperinsulinism. *Horm Res Paediatr*. 2024;97:279–298. [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/). Fuente complementaria para sospecha de hiperinsulinismo y precauciones terapéuticas.
 
-**Revisión documental:** 2 de diciembre de 2026. Las calculadoras derivan de la equivalencia de concentración y volumen; las decisiones organizativas IIB y la resolución de intervalos no especificados en SENeo son adaptaciones propuestas. Versión para revisión clínica local; no constituye un protocolo institucional validado.
+3. Canadian Paediatric Society. [The screening and management of newborns at risk for low blood glucose](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose). Actualización: 28 de marzo de 2025.
+
+**Revisión documental:** 2 de diciembre de 2026. **Validación clínica local:** no realizada.
