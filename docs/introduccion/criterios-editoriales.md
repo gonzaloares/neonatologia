@@ -35,6 +35,8 @@ Preferir tablas breves, pasos numerados, criterios explícitos y algoritmos de l
 
 Las recomendaciones de primera pantalla deberán ser útiles sin depender de una calculadora o de un enlace externo. Las funciones interactivas solo complementarán las instrucciones verificadas.
 
+**Índice progresivo:** publicar únicamente protocolos con contenido clínico desarrollado. Cada nuevo capítulo debe incorporarse al índice de inicio, a la navegación de MkDocs y al índice de su área; crear o activar el área solo cuando contenga al menos un protocolo. No mostrar categorías vacías, títulos de capítulos futuros ni marcadores de contenido pendiente. El manual PDF debe incluir exclusivamente los capítulos clínicos publicados en la navegación. Los criterios editoriales y las páginas de trabajo se conservan en el repositorio, fuera de la navegación asistencial.
+
 ## Seguridad farmacológica
 
 Comprobar independientemente indicación, peso, edad gestacional y posnatal, dosis, intervalo, vía, concentración final, diluyente, velocidad, máximos, compatibilidades y ajustes según función renal cuando aplique.

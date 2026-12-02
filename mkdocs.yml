@@ -19,34 +19,26 @@ theme:
 nav:
   - Inicio: index.md
   - Descargar manual (PDF): https://gonzaloares.github.io/neonatologia/manual-neonatologia.pdf
-  - Sala de partos y reanimación:
-      - sala-partos/index.md
-  - Recién nacido sano:
-      - recien-nacido-sano/index.md
-  - Respiratorio:
-      - respiratorio/index.md
-  - Infeccioso:
-      - infeccioso/index.md
-  - Nutrición y fluidoterapia:
-      - nutricion/index.md
   - Endocrino-metabólico:
       - metabolismo/index.md
       - Hipoglucemia neonatal: metabolismo/hipoglucemia-neonatal.md
-  - Ictericia y hematología:
-      - hematologia/index.md
-  - Neurología:
-      - neurologia/index.md
-  - Cardiología:
-      - cardiologia/index.md
-  - Prematuridad y seguimiento:
-      - prematuridad/index.md
-  - Procedimientos y accesos:
-      - procedimientos/index.md
-  - Seguridad y familias:
-      - seguridad/index.md
-  - Criterios editoriales:
-      - introduccion/index.md
-      - Criterios de redacción y seguridad: introduccion/criterios-editoriales.md
+
+# Las áreas sin protocolos no se publican ni aparecen en el buscador.
+# Retirar la exclusión de cada índice al incorporar su primer capítulo.
+exclude_docs: |
+  /sala-partos/index.md
+  /recien-nacido-sano/index.md
+  /respiratorio/index.md
+  /infeccioso/index.md
+  /nutricion/index.md
+  /hematologia/index.md
+  /neurologia/index.md
+  /cardiologia/index.md
+  /prematuridad/index.md
+  /procedimientos/index.md
+  /seguridad/index.md
+  /introduccion/
+
 plugins:
   - search:
       lang: es

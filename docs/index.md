@@ -10,19 +10,12 @@ El PDF se genera automáticamente a partir de los protocolos cada vez que se act
 
 </div>
 
-<div class="area-grid" markdown="1">
+## Índice de protocolos
 
-- [Sala de partos y reanimación](sala-partos/index.md)
-- [Recién nacido sano](recien-nacido-sano/index.md)
-- [Respiratorio](respiratorio/index.md)
-- [Infeccioso](infeccioso/index.md)
-- [Nutrición y fluidoterapia](nutricion/index.md)
-- [Endocrino-metabólico](metabolismo/index.md)
-- [Ictericia y hematología](hematologia/index.md)
-- [Neurología](neurologia/index.md)
-- [Cardiología](cardiologia/index.md)
-- [Prematuridad y seguimiento](prematuridad/index.md)
-- [Procedimientos y accesos](procedimientos/index.md)
-- [Seguridad y familias](seguridad/index.md)
+### Endocrino-metabólico
+
+<div class="protocol-index" markdown="1">
+
+- [Hipoglucemia neonatal](metabolismo/hipoglucemia-neonatal.md)
 
 </div>

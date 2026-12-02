@@ -133,12 +133,7 @@ def chapters_from_navigation(nav: list, doc_root: Path):
                     continue
                 seen.add(path)
                 yield group, str(label), path
-    for file in sorted(doc_root.rglob('*.md')):
-        if file.name == 'index.md':
-            continue
-        path = file.relative_to(doc_root).as_posix()
-        if path not in seen:
-            yield 'Otros protocolos', file.stem.replace('-', ' ').title(), path
+    # No incluir archivos de trabajo ni capítulos ausentes de la navegación.
 
 def site_html_path(site: Path, doc_path: str) -> Path:
     return site / Path(doc_path[:-3]) / 'index.html'
