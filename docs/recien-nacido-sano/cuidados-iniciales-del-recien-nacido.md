@@ -14,54 +14,28 @@
 
 <div class="protocol-intro" markdown="1">
 
-**Ámbito:** RN a término sano y prematuro tardío clínicamente estable, desde el nacimiento hasta el alta. Los RN <34 semanas, sintomáticos o que requieren soporte siguen el protocolo de estabilización/reanimación neonatal y el circuito de ingreso correspondiente.
+**Ámbito:** cuidados del recién nacido a término y prematuro tardío clínicamente estable, desde el nacimiento hasta el alta.
 
-**Consulta rápida:** si respira o llora, tiene buen tono y EG ≥34 semanas, piel con piel y pinzamiento tardío ≥60 s. Mantener temperatura 36,5–37,5 °C. Si apnea o FC <100 lpm, iniciar ventilación con presión positiva sin demora.
+Los recién nacidos de **≥34 semanas** con evaluación inicial positiva (respiración espontánea normal, buen tono y estabilidad clínica) pueden permanecer en contacto piel con piel con su madre.
 
 </div>
 
 <a id="paritorio"></a>
 ## 1. Actuación en paritorio
 
-### Antes del parto
+### Tras el nacimiento
 
-- Revisar edad gestacional, crecimiento fetal, ecografías, grupo/Rh y anticuerpos maternos, serologías (VIH, sífilis, HBsAg), estreptococo del grupo B (EGB), diabetes, medicación y antecedentes relevantes.
-- Identificar fiebre materna, sospecha de infección intraamniótica, duración de bolsa rota, profilaxis antibiótica intraparto, alteración del bienestar fetal, meconio, prematuridad o malformación.
-- Comprobar material de estabilización, fuente de calor, ventilación, aire/oxígeno, aspiración, pulsioxímetro y reloj. Asignar responsables si parto de riesgo.
-
-### Al nacimiento: tres preguntas
-
-1. ¿Edad gestacional ≥34 semanas?
-2. ¿Respira o llora?
-3. ¿Buen tono muscular?
-
-**Si las tres respuestas son afirmativas:**
-
-- Contacto piel con piel inmediato.
-- Secar, retirar paños húmedos y cubrir con paños secos y calientes; mantener vía aérea libre.
-- Pinzamiento tardío del cordón ≥60 segundos, si la situación maternofetal lo permite.
-- Identificar al RN y comprobar concordancia con la madre.
-- Reevaluar respiración, tono, color y temperatura frecuentemente.
-- Apgar al minuto y a los 5 minutos. Si <7 a los 5 minutos, repetir cada 5 minutos hasta los 20 minutos mientras proceda. El Apgar no determina cuándo iniciar la reanimación.
-
-<div class="clinical-card clinical-card-danger" markdown="1">
-
-**Si alguna respuesta es negativa:** valorar inmediatamente necesidad de estabilización en cuna térmica. No todas las respuestas negativas implican necesidad de ventilación.
-
-- Calor, posición neutra de la cabeza, secado y estímulo suave (en <32 semanas, protección plástica sin secar el cuerpo).
-- Apnea, respiración agónica o FC <100 lpm: iniciar ventilación con presión positiva sin demora, idealmente en el primer minuto. Activar protocolo de reanimación neonatal.
-- Respiración espontánea con dificultad: valorar soporte respiratorio y monitorización preductal.
-- No retrasar la ventilación por pinzamiento tardío.
-- No aspirar sistemáticamente boca, nariz ni tráquea, incluso con líquido meconial; aspirar únicamente si existe obstrucción que dificulta la ventilación.
-
-</div>
-
-[Algoritmo SENeo 2026 de sala de partos](https://www.seneo.es/images/site/comisiones/rcp/2026-RCP_NEONATAL-Algoritmos_sala_partos.pdf)
+- Iniciar contacto piel con piel inmediato.
+- Secar al recién nacido, retirar los paños húmedos y cubrir con paños secos y calientes, manteniendo la vía aérea libre.
+- Realizar pinzamiento tardío del cordón umbilical (≥60 segundos), si la situación maternofetal lo permite.
+- Identificar al recién nacido y comprobar la concordancia con la madre.
+- Reevaluar periódicamente la respiración, el tono, el color y la temperatura.
+- Registrar Apgar al minuto y a los 5 minutos. Si es <7 a los 5 minutos, repetir cada 5 minutos hasta los 20 minutos.
 
 <a id="piel-con-piel"></a>
 ## 2. Primeras dos horas: piel con piel y alimentación
 
-- Mantener contacto directo sin interrupciones evitables, al menos 50 minutos; idealmente 2–3 horas según SENeo 2023.
+- Mantener contacto directo sin interrupciones evitables, al menos 50 minutos; idealmente 2–3 horas.
 - Madre despierta y en posición semirreclinada. RN sobre el tórax, cara visible, cabeza lateralizada, cuello neutro o ligeramente extendido, nariz y boca libres.
 - Vigilancia sanitaria frecuente de respiración, color, actividad, posición y temperatura. Asegurar supervisión reforzada en cesárea, sedación materna, cansancio extremo o primer amamantamiento.
 - Si la madre no puede mantener una posición segura, utilizar piel con piel con acompañante despierto bajo vigilancia o colocar al RN en cuna en decúbito supino.
@@ -93,21 +67,18 @@ Registrar controles según circuito asistencial y ante cualquier cambio clínico
 |---|---|
 | Vitamina K1 | RN a término: 1 mg IM en muslo dentro de las primeras 6 h (0,1 mL de presentación 10 mg/mL). |
 | Profilaxis ocular | Eritromicina oftálmica 0,5% o tetraciclina 1%, en ambos ojos, una aplicación precoz tras piel con piel, con preparación unidosis y según disponibilidad de Farmacia. |
-| Cordón umbilical | Cura limpia y seca. Si se ensucia, agua y jabón y secado posterior. No antisépticos rutinarios. |
 | Hijo de madre HBsAg positiva | Vacuna frente a VHB + inmunoglobulina específica anti-VHB 0,5 mL IM, en muslos diferentes, antes de 12 h. Programar seguimiento y completar vacunación. |
 | HBsAg materno desconocido | Solicitar serología urgente y administrar vacuna VHB antes de 12 h. Si peso <2.000 g, administrar también inmunoglobulina antes de 12 h; si ≥2.000 g, añadirla lo antes posible si la madre es positiva (máximo 7 días); si no puede conocerse el estado materno, actuar como positivo. |
 
 ### Vitamina K: situaciones especiales
 
-Según ficha de vitamina K de la Guía farmacoterapéutica neonatal SENeo 2025 (p. 156):
+Dosis profiláctica según edad gestacional y peso:
 
 | RN | Dosis profiláctica | Volumen a 10 mg/mL |
 |---|---:|---:|
 | RNT o RNPT ≥32 semanas | 1 mg IM (o IV lenta si está indicada) | 0,10 mL |
 | RNPT <32 semanas y >1.000 g | 0,5 mg IM o IV lenta | 0,05 mL |
 | RNPT <1.000 g | 0,3 mg IM o IV lenta | 0,03 mL |
-
-Para RN fuera del ámbito del protocolo, confirmar la pauta individual con Neonatología/Farmacia antes de administrar; en particular con peso de 1.000 g exactos o cuando los criterios de peso y edad gestacional conduzcan a dosis diferentes. Utilizar una presentación y jeringa adecuadas para volúmenes pequeños.
 
 Si rechazo de IM en RN a término sano y elegible: informar de menor eficacia de la vía oral y prescribir 2 mg VO al nacimiento, 2 mg a los 4–7 días y 2 mg a las 4 semanas. Documentar rechazo, elección, prescripción y seguimiento. No utilizar vía oral en prematuros, RN enfermos, colestasis/malabsorción, diarrea, tratamiento antibiótico o determinados fármacos maternos que interfieran con vitamina K.
 
@@ -124,6 +95,7 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 - Caderas (Ortolani y Barlow), extremidades y exploración neurológica.
 - Registrar diuresis y meconio; revisar si no hay micción a las 24 h o deposición a las 48 h; valorar antes si hay distensión o vómitos biliosos.
 - No realizar baño rutinario inmediato; preservar normotermia y respetar preferencias familiares.
+- **Cuidados del cordón umbilical:** mantenerlo siempre limpio y seco, lavar con agua y jabón y secar después. No utilizar antisépticos de forma rutinaria.
 - Alojamiento conjunto. Para dormir, decúbito supino sobre superficie firme, plana y despejada en cuna propia.
 
 ### Pruebas según factores de riesgo
@@ -133,9 +105,6 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 | RN sano, asintomático, sin riesgo | No analítica, glucemia ni hemocultivo rutinarios. |
 | Riesgo de hipoglucemia: hijo de madre diabética, PEG/GEG, prematuro, bajo peso o estrés perinatal | Alimentar en primera hora. Glucemia según [protocolo de hipoglucemia neonatal](../metabolismo/hipoglucemia-neonatal.md); si sintomático, medición inmediata sin retrasar tratamiento. |
 | Riesgo de sepsis precoz | Revisar EGB, profilaxis, fiebre, sospecha de infección intraamniótica, bolsa rota y EG. Aplicar [protocolo de riesgo infeccioso y sepsis vertical](../infeccioso/riesgo-infeccioso-sepsis-vertical.md); si síntomas, evaluación y tratamiento urgentes. |
-| Madre Rh negativa | Grupo/Rh y Coombs directo del RN según protocolo de incompatibilidad. |
-| Madre grupo O | Considerar grupo y Coombs si alta precoz o ictericia temprana; también si otros datos de hemólisis. |
-| Anticuerpos maternos significativos | Evaluación dirigida de enfermedad hemolítica neonatal. |
 | Ictericia antes de 24 h | Medir bilirrubina sérica sin demora y valorar hemólisis y otras etiologías. |
 | Hallazgo prenatal o antecedente materno específico | Aplicar protocolo correspondiente (infección congénita, tiroides, anomalías, etc.). |
 
@@ -145,7 +114,7 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 - Lactancia materna a demanda si es la opción familiar, habitualmente 8–12 tomas o más en 24 h.
 - Comprobar agarre, deglución, frecuencia de tomas, eliminación y evolución del peso.
 - Peso diario. Si pérdida excesiva o progresiva (especial atención al acercarse al 10%), valorar ingesta, hidratación y riesgo de hipernatremia; no considerar el 10% un objetivo normal ni suplementar automáticamente sin evaluar.
-- Prematuro tardío: vigilancia más estrecha de glucemia, temperatura, ingesta, ictericia y peso; evitar alta si pérdida >7% según SENeo 2023.
+- Prematuro tardío: vigilancia más estrecha de glucemia, temperatura, ingesta, ictericia y peso; evitar alta si pérdida >7%.
 - Si se precisa suplemento, elegir leche materna extraída si está disponible; individualizar tipo, volumen, vía y plan de extracción/apoyo a la lactancia. Si fórmula por elección familiar, enseñar preparación segura.
 - Evaluar ictericia en cada revisión. Determinar bilirrubina transcutánea o sérica ante factores de riesgo, ictericia significativa o alta precoz; en prematuro tardío, medir antes de alta. Interpretar por horas de vida, edad gestacional y riesgo de neurotoxicidad en el [protocolo de hiperbilirrubinemia neonatal](../hematologia/hiperbilirrubinemia-neonatal.md).
 
@@ -186,7 +155,7 @@ Si el RN está sintomático, la evaluación clínica es inmediata y no debe espe
 - Revisar indicación de inmunización frente a VRS según campaña autonómica vigente.
 - Informe y cita pediátrica: dentro de 72 h tras el alta; 24–48 h si prematuro tardío; adelantar según riesgo clínico o problemas de alimentación.
 
-SENeo 2023 orienta alta habitual tras 48 h de parto vaginal o 72 h tras cesárea. Alta precoz entre 24 y 48 h solo si RN a término de bajo riesgo, con criterios clínicos cumplidos, protocolo específico y seguimiento garantizado.
+Alta habitual tras 48 h de parto vaginal o 72 h tras cesárea. Alta precoz entre 24 y 48 h solo si RN a término de bajo riesgo, con criterios clínicos cumplidos, protocolo específico y seguimiento garantizado.
 
 **Signos de alarma para familias:** dificultad para respirar, color azulado, fiebre ≥38 °C, hipotermia persistente, decaimiento, dificultad para despertarle o alimentarle, disminución marcada de orina, vómitos verdes, ictericia precoz o progresiva. Consultar de forma urgente.
 
