@@ -12,6 +12,14 @@ El PDF se genera automáticamente a partir de los protocolos cada vez que se act
 
 ## Índice de protocolos
 
+### Recién nacido sano
+
+<div class="protocol-index" markdown="1">
+
+- [Cuidados iniciales del recién nacido](recien-nacido-sano/cuidados-iniciales-del-recien-nacido.md)
+
+</div>
+
 ### Endocrino-metabólico
 
 <div class="protocol-index" markdown="1">

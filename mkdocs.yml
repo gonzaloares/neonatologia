@@ -19,6 +19,9 @@ theme:
 nav:
   - Inicio: index.md
   - Descargar manual (PDF): https://gonzaloares.github.io/neonatologia/manual-neonatologia.pdf
+  - Recién nacido sano:
+      - recien-nacido-sano/index.md
+      - Cuidados iniciales del recién nacido: recien-nacido-sano/cuidados-iniciales-del-recien-nacido.md
   - Endocrino-metabólico:
       - metabolismo/index.md
       - Hipoglucemia neonatal: metabolismo/hipoglucemia-neonatal.md
@@ -33,7 +36,6 @@ nav:
 # Retirar la exclusión de cada índice al incorporar su primer capítulo.
 exclude_docs: |
   /sala-partos/index.md
-  /recien-nacido-sano/index.md
   /respiratorio/index.md
   /nutricion/index.md
   /neurologia/index.md
