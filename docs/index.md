@@ -20,6 +20,14 @@ El PDF se genera automáticamente a partir de los protocolos cada vez que se act
 
 </div>
 
+### Respiratorio
+
+<div class="protocol-index" markdown="1">
+
+- [Ventilación mecánica neonatal](respiratorio/ventilacion-mecanica-neonatal.md)
+
+</div>
+
 ### Endocrino-metabólico
 
 <div class="protocol-index" markdown="1">
