@@ -89,7 +89,7 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 
 - Antropometría: peso, longitud y perímetro craneal; percentiles por sexo y edad gestacional.
 - Aspecto general, piel, hidratación, color, tono y reactividad.
-- Cabeza, fontanelas, suturas, ojos (reflejo rojo), paladar, cuello y clavículas.
+- Cabeza, fontanelas, suturas, ojos, paladar, cuello y clavículas.
 - Auscultación cardiopulmonar y pulsos femorales bilaterales.
 - Abdomen, cordón, genitales, ano y columna.
 - Caderas (Ortolani y Barlow), extremidades y exploración neurológica.
@@ -114,9 +114,9 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 - Lactancia materna a demanda si es la opción familiar, habitualmente 8–12 tomas o más en 24 h.
 - Comprobar agarre, deglución, frecuencia de tomas, eliminación y evolución del peso.
 - Peso diario. Si pérdida excesiva o progresiva (especial atención al acercarse al 10%), valorar ingesta, hidratación y riesgo de hipernatremia; no considerar el 10% un objetivo normal ni suplementar automáticamente sin evaluar.
-- Prematuro tardío: vigilancia más estrecha de glucemia, temperatura, ingesta, ictericia y peso; evitar alta si pérdida >7%.
+- Prematuro tardío: vigilancia más estrecha de glucemia, temperatura, ingesta, ictericia y peso.
 - Si se precisa suplemento, elegir leche materna extraída si está disponible; individualizar tipo, volumen, vía y plan de extracción/apoyo a la lactancia. Si fórmula por elección familiar, enseñar preparación segura.
-- Evaluar ictericia en cada revisión. Determinar bilirrubina transcutánea o sérica ante factores de riesgo, ictericia significativa o alta precoz; en prematuro tardío, medir antes de alta. Interpretar por horas de vida, edad gestacional y riesgo de neurotoxicidad en el [protocolo de hiperbilirrubinemia neonatal](../hematologia/hiperbilirrubinemia-neonatal.md).
+- Evaluar ictericia en cada revisión. Determinar bilirrubina transcutánea o sérica cuando exista indicación clínica (p. ej., ictericia significativa o factores de riesgo). Interpretar por horas de vida, edad gestacional y riesgo de neurotoxicidad en el [protocolo de hiperbilirrubinemia neonatal](../hematologia/hiperbilirrubinemia-neonatal.md).
 
 <a id="cribados"></a>
 ## 7. Cribados neonatales: Comunidad de Madrid
@@ -125,7 +125,7 @@ Exploración pediátrica completa durante las primeras 24 horas y repetir antes 
 |---|---|
 | Cardiopatías congénitas críticas | 6–24 h, en RN asintomáticos ≥34 semanas no ingresados en Neonatología. |
 | Endocrino-metabólico (talón) | 24–72 h, siempre antes del alta. Programa ampliado a 36 enfermedades desde 01/12/2026 según CAM. |
-| Hipoacusia | Después de las primeras 24 h y antes del alta; asegurar realización antes de 1 mes y circuito de confirmación si no pasa. |
+| Hipoacusia | Después de las primeras 24 h y antes del alta. **Si no pasa el cribado, citar para repetirlo a los 15 días.** |
 
 ### Algoritmo de cribado cardíaco (CAM 2025)
 
@@ -152,10 +152,10 @@ Si el RN está sintomático, la evaluación clínica es inmediata y no debe espe
 - Profilaxis y cribados registrados; circuito explícito para pendientes.
 - Riesgo infeccioso y metabólico resuelto o plan de seguimiento establecido.
 - Educación familiar: alimentación, cordón, sueño seguro, seguridad en transporte, signos de alarma y cuándo consultar.
-- Revisar indicación de inmunización frente a VRS según campaña autonómica vigente.
-- Informe y cita pediátrica: dentro de 72 h tras el alta; 24–48 h si prematuro tardío; adelantar según riesgo clínico o problemas de alimentación.
+- Revisar indicación de inmunización frente a VRS según recomendaciones vigentes.
+- Informe y cita pediátrica: **48–72 horas tras el alta**; individualizar según riesgo clínico o problemas de alimentación.
 
-Alta habitual tras 48 h de parto vaginal o 72 h tras cesárea. Alta precoz entre 24 y 48 h solo si RN a término de bajo riesgo, con criterios clínicos cumplidos, protocolo específico y seguimiento garantizado.
+**Alta habitual tras 48 horas.** Alta precoz entre 24 y 48 h solo si RN a término de bajo riesgo, con criterios clínicos cumplidos, protocolo específico y seguimiento garantizado.
 
 **Signos de alarma para familias:** dificultad para respirar, color azulado, fiebre ≥38 °C, hipotermia persistente, decaimiento, dificultad para despertarle o alimentarle, disminución marcada de orina, vómitos verdes, ictericia precoz o progresiva. Consultar de forma urgente.
 
