@@ -155,7 +155,35 @@ Si el RN está sintomático, la evaluación clínica es inmediata y no debe espe
 - Revisar indicación de inmunización frente a VRS según recomendaciones vigentes.
 - Informe y cita pediátrica: **48–72 horas tras el alta**; individualizar según riesgo clínico o problemas de alimentación.
 
-**Alta habitual tras 48 horas.** Alta precoz entre 24 y 48 h solo si RN a término de bajo riesgo, con criterios clínicos cumplidos, protocolo específico y seguimiento garantizado.
+**Alta habitual tras 48 horas.** El **alta precoz (entre 24 y 48 horas de vida)** requiere que se cumplan **todos los criterios maternos y neonatales** siguientes, con seguimiento garantizado.
+
+### Alta precoz: criterios de inclusión maternos
+
+- [ ] La madre desea dejar el hospital antes de las 48 horas tras el nacimiento.
+- [ ] Dispone de ayuda familiar.
+- [ ] Puérpera sin patología asociada (preeclampsia, infección puerperal u otra) que contraindique el alta.
+- [ ] Gestación controlada.
+- [ ] Grupos sanguíneos y prueba de Coombs conocidos en madre y recién nacido; asegurada la administración de **inmunoglobulina anti-D** cuando esté indicada.
+- [ ] Serología negativa para VIH y sífilis. Si la madre tiene hepatitis B, se ha administrado al recién nacido **inmunoglobulina específica antihepatitis B y vacuna frente a hepatitis B**.
+- [ ] Control adecuado del dolor.
+- [ ] Buen estado del periné y ritmos miccional e intestinal adecuados.
+- [ ] Medios disponibles para acudir al hospital a la **consulta de alta temprana al día siguiente del alta**.
+- [ ] Ausencia de patología maternofetal durante la gestación que constituya criterio de exclusión.
+
+### Alta precoz: criterios de inclusión del recién nacido
+
+- [ ] **Más de 24 horas de vida**.
+- [ ] Recién nacido **a término**.
+- [ ] Peso adecuado para la edad gestacional (**individualizar según el caso**).
+- [ ] Alimentación oral adecuada.
+- [ ] Exploración clínica y signos vitales normales.
+- [ ] Ausencia de enfermedad que requiera hospitalización.
+- [ ] Capacidad para mantener la temperatura corporal.
+- [ ] Micción y expulsión de meconio.
+- [ ] Ausencia de ictericia significativa.
+- [ ] Ausencia de factores de riesgo de infección.
+
+**Seguimiento específico del alta precoz:** garantizar la **consulta hospitalaria de alta temprana al día siguiente**. Mantener además la continuidad asistencial con Pediatría de Atención Primaria; individualizar los plazos ante cualquier incidencia.
 
 **Signos de alarma para familias:** dificultad para respirar, color azulado, fiebre ≥38 °C, hipotermia persistente, decaimiento, dificultad para despertarle o alimentarle, disminución marcada de orina, vómitos verdes, ictericia precoz o progresiva. Consultar de forma urgente.
 
