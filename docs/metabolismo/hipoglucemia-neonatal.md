@@ -43,7 +43,7 @@
 | **Asintomático, 0–4 h** | **<25 mg/dL** | **Gel 40 % 0,5 mL/kg + toma**; repetir en 30–45 min |
 | **Asintomático, 4–24 h** | **<35 mg/dL** | **Gel + toma**; repetir en 30–45 min |
 | **Asintomático, 24–48 h** | **<45 mg/dL** | **Gel + toma**; repetir en 30–45 min |
-| **Asintomático, ≥48 h** | **<60 mg/dL** | Si **<45**: gel + toma; si **45–59**: toma eficaz + confirmación/recontrol en **30–45 min**; investigar si persiste |
+| **Asintomático, ≥48 h** | **<60 mg/dL** | **Gel 40 % 0,5 mL/kg + toma**; repetir glucemia en **30–45 min**. Si persiste <60, seguir algoritmo y valorar glucosa IV |
 
 **Si no consigue alcanzar el objetivo tras alimentación/gel, hay recurrencia o no tolera una toma segura → iniciar glucosa IV.** En valores muy bajos, empeoramiento clínico o imposibilidad de alimentación no prolongar intentos orales.
 
@@ -57,7 +57,7 @@ La hipoglucemia neonatal suele definirse por consenso como **<47 mg/dL (2,6 mmol
 | **0–4 h** | <40 mg/dL | <25 mg/dL | ≥50 mg/dL |
 | **4–24 h** | <45 mg/dL | <35 mg/dL | ≥50 mg/dL |
 | **24–48 h** | <50 mg/dL | <45 mg/dL | ≥50 mg/dL |
-| **≥48 h** | <60 mg/dL | <45 mg/dL; **45–59 requiere actuación y control** | ≥60 mg/dL |
+| **≥48 h** | <60 mg/dL | **<60 mg/dL** | ≥60 mg/dL |
 
 - **Transitoria:** aparece durante la adaptación de las primeras 72 horas y se resuelve.
 - **Persistente o sospechosa de patología:** más allá de 72 horas, dependencia de glucosa IV >72 horas, o necesidad de GIR **≥12 mg/kg/min**.
@@ -93,7 +93,7 @@ El glucómetro permite una decisión rápida, pero es menos preciso con glucemia
 <a id="asintomatico"></a>
 ## 4. Manejo del recién nacido asintomático
 
-En cualquier tramo, si se indica **gel 40 %: 0,5 mL/kg por mucosa bucal, seguido de una toma supervisada** (LM o fórmula; **5–10 mL/kg** si se cuantifica el suplemento). Repetir glucemia **30–45 min tras finalizar la toma**.
+En cualquier tramo, si se indica **gel 40 %: 0,5 mL/kg por mucosa bucal, seguido de una toma supervisada** (LM o fórmula; **5–10 mL/kg** si se cuantifica el suplemento). Repetir glucemia **30–45 min tras finalizar la toma**. **A partir de las 48 h, administrar gel y toma con toda glucemia <60 mg/dL** en el RN asintomático que puede alimentarse; no utilizar 45 mg/dL como umbral operativo.
 
 | Edad | Glucemia inicial | Glucemia tras gel/toma | Siguiente actuación |
 |---|---|---|---|
@@ -105,9 +105,9 @@ En cualquier tramo, si se indica **gel 40 %: 0,5 mL/kg por mucosa bucal, seguido
 | | | **≥45** | Continuar alimentación y vigilancia hasta objetivo |
 | **24–48 h** | **<45** | **<45** | Repetir gel + toma; si vuelve a ser <45, **ingreso y glucosa IV** |
 | | | **≥45** | Continuar controles hasta ≥50 |
-| **≥48 h** | **<45** | **<45** | **Ingreso, glucosa IV y valoración etiológica** si persiste |
-| | | **45–59** | Alimentación y control en 30–45 min; si sigue <60, **evaluar persistencia e indicar glucosa IV según evolución** |
-| **≥48 h** | **45–59** | Tras toma sigue <60 | Confirmar en plasma; revisar ingesta y **no cerrar el seguimiento**; iniciar IV si no mantiene ≥60 |
+| **≥48 h** | **<60** | **<45** | **Ingreso y glucosa IV**; confirmar en plasma y valorar etiología |
+| | | **45–59** | **Repetir gel 40 % + toma** y controlar a los **30–45 min**; si sigue <60, **ingreso y glucosa IV** |
+| | | **≥60** | Alimentación y controles preprandiales; valorar estudio si hay episodios recurrentes |
 
 **Límite del manejo oral:** si se precisa un **tercer gel consecutivo o cinco dosis totales**, ingresar y valorar glucosa IV. **No prolongar el gel** ante cifras muy bajas, mala perfusión, incapacidad para alimentarse o aparición de síntomas.
 
