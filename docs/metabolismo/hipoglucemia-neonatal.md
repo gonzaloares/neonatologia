@@ -151,7 +151,7 @@ Si se retrasa el acceso vascular en una hipoglucemia grave, consultar las medida
 1. Medir el volumen con jeringa oral. Con guantes, secar suavemente la mucosa interna de ambas mejillas.
 2. Dividir la dosis en **2–4 porciones** y aplicarlas alternando las mejillas, con masaje suave.
 3. Ofrecer una **toma eficaz** inmediatamente después (LM, leche extraída o fórmula).
-4. **Controlar glucemia a los 30–45 min** de acabar la toma y seguir el algoritmo del apartado 4 o 5.
+3. **Controlar glucemia a los 30–45 min** de acabar la toma y seguir el algoritmo del apartado 4 o 5.
 
 | Peso | Gel 40 % | Leche, si suplemento cuantificado de 5–10 mL/kg |
 |---|---:|---:|
@@ -182,7 +182,7 @@ Hipoglucemia con clínica grave o síntomas no resueltos; glucemia persistenteme
 **Primer control a los 30–45 minutos** de iniciar la perfusión y tras cada ajuste de GIR. Si no alcanza el objetivo:
 
 1. Revisar **vía, bomba, concentración y velocidad prescrita/real**.
-2. **Aumentar GIR** de forma escalonada (por ejemplo, **1 mg/kg/min por ajuste**) según glucemia y aporte hídrico permitido.
+1. **Aumentar GIR** de forma escalonada (por ejemplo, **1 mg/kg/min por ajuste**) según glucemia y aporte hídrico permitido.
 3. Repetir glucemia en **30–45 min**. No sustituir la perfusión con bolos repetidos.
 4. Si requiere **≥12 mg/kg/min** o permanece refractario, obtener muestra crítica, consultar centro de referencia y planificar terapéutica especializada.
 
@@ -340,10 +340,9 @@ Pedir **valoración de Endocrinología Pediátrica** y contactar con el centro n
 <a id="bibliografia"></a>
 ## 13. Bibliografía
 
-1. **García Ordóñez A, Frías García E, Alonso M.** *Hipoglucemia neonatal*. Protocolo clínico, abril de 2026, 12 páginas. **Referencia principal** para los umbrales por horas de vida, gel de dextrosa, tratamiento IV, controles y destete.
-2. **Galve Pradel Z, Serrano Viñuales I, Subirón Ortego R.** Hipoglucemia neonatal transitoria y persistente. En: *Protocolos de la Sociedad Española de Neonatología*. SENeo; 2023.
-3. **Riaza Gómez M, Jimeno Ruiz S, Ortiz Movilla R (coords.).** *Guía farmacoterapéutica neonatal*. Segurneo; 2025. Monografías: glucagón, diazóxido e hidrocortisona.
-4. **Safer Care Victoria.** [Hypoglycaemia in neonates](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/hypoglycaemia-in-neonates). Actualización 2024. Dosis de rescate de glucagón y monitorización.
-5. **NeoMED / Australasian Neonatal Medicines Formulary.** [Glucagon — Standard Concentration (Newborn Use Only)](https://www.anmfonline.org/wp-content/uploads/2026/02/Glucagon-Standard-concentration_ANMFv1.1_20260416-1.pdf). Dosis máxima de glucagón 1 mg.
-6. **International Hyperinsulinism Guidelines Group.** [International Guidelines for the Diagnosis and Management of Hyperinsulinism](https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/). *Horm Res Paediatr.* 2024;97:279–298. Manejo especializado de hiperinsulinismo.
-7. **Canadian Paediatric Society.** [The screening and management of newborns at risk for low blood glucose](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose). Actualización 2025.
+1. **Galve Pradel Z, Serrano Viñuales I, Subirón Ortego R.** Hipoglucemia neonatal transitoria y persistente. En: *Protocolos de la Sociedad Española de Neonatología*. SENeo; 2023.
+2. **Riaza Gómez M, Jimeno Ruiz S, Ortiz Movilla R (coords.).** *Guía farmacoterapéutica neonatal*. Segurneo; 2025. Monografías: glucagón, diazóxido e hidrocortisona.
+3. **Safer Care Victoria.** [Hypoglycaemia in neonates](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/hypoglycaemia-in-neonates). Actualización 2024. Dosis de rescate de glucagón y monitorización.
+4. **NeoMED / Australasian Neonatal Medicines Formulary.** [Glucagon — Standard Concentration (Newborn Use Only)](https://www.anmfonline.org/wp-content/uploads/2026/02/Glucagon-Standard-concentration_ANMFv1.1_20260416-1.pdf). Dosis máxima de glucagón 1 mg.
+5. **International Hyperinsulinism Guidelines Group.** [International Guidelines for the Diagnosis and Management of Hyperinsulinism](https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/). *Horm Res Paediatr.* 2024;97:279–298. Manejo especializado de hiperinsulinismo.
+6. **Canadian Paediatric Society.** [The screening and management of newborns at risk for low blood glucose](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose). Actualización 2025.
