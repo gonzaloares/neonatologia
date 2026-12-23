@@ -2,13 +2,14 @@
 
 <nav class="protocol-shortcuts" aria-label="Accesos rápidos del protocolo">
   <a href="#urgente">Actuación inmediata</a>
-  <a href="#objetivos">Objetivos</a>
+  <a href="#objetivos">Umbrales</a>
   <a href="#cribado">Cribado</a>
   <a href="#asintomatico">Asintomático</a>
   <a href="#sintomatico">Sintomático</a>
   <a href="#gel">Gel 40 %</a>
   <a href="#iv">Glucosa IV</a>
-  <a href="#calculadora">Calculadora</a>
+  <a href="#destete">Destete</a>
+  <a href="#calculadora">Calculadora GIR</a>
   <a href="#preparacion">Preparación SG</a>
   <a href="#persistente">Persistente</a>
   <a href="#alta">Alta</a>
@@ -17,9 +18,9 @@
 
 <div class="protocol-intro" markdown="1">
 
-**Ámbito:** RN **≥35 semanas**. En prematuros de menor edad gestacional, individualizar el tratamiento.
+**Consulta de guardia:** identificar síntomas, **horas de vida**, glucemia y respuesta a la alimentación. En el recién nacido con factores de riesgo, los **umbrales para iniciar tratamiento** son diferentes de los **objetivos de glucemia**.
 
-Decidir según **síntomas, horas de vida y glucemia**. Objetivo ≥50 mg/dL durante las primeras 48 h; >60 mg/dL después. El umbral para intervenir no equivale al objetivo terapéutico.
+**Objetivo terapéutico:** **≥50 mg/dL antes de las 48 h** y **≥60 mg/dL desde las 48 h**.
 
 </div>
 
@@ -28,152 +29,185 @@ Decidir según **síntomas, horas de vida y glucemia**. Objetivo ≥50 mg/dL dur
 
 <div class="clinical-card clinical-card-danger" markdown="1">
 
-**Hipoglucemia con síntomas graves (convulsiones, letargia, apnea o compromiso vital):** estabilización ABC, monitorización, ingreso y glucosa IV inmediata. Extraer glucemia plasmática sin demorar el tratamiento.
+**Convulsiones, alteración de conciencia, apnea, bradicardia o compromiso vital con hipoglucemia:** estabilizar y monitorizar; obtener glucemia y acceso IV. Administrar **SG10 % 2 mL/kg IV en 5–15 min**, seguido inmediatamente de **perfusión continua de glucosa 5–8 mg/kg/min**. **Repetir glucemia a los 30–45 min.**
 
-**Bolo SG10 %: 2 mL/kg IV en 5–15 min** (200 mg/kg), seguido de perfusión de **5–8 mg/kg/min**. Control a los **30–45 min** del inicio y de cada ajuste.
+**No retrasar el tratamiento** por esperar la glucemia plasmática de confirmación.
 
 </div>
 
-| RN asintomático: edad | Umbral de tratamiento oral |
-|---|---:|
-| 0–4 h | <25 mg/dL |
-| 4–24 h | <35 mg/dL |
-| 24–48 h | <45 mg/dL |
+| Situación clínica | Glucemia / horas de vida | Qué hacer ahora |
+|---|---|---|
+| **Sintomático grave** | Hipoglucemia documentada o muy probable | **Ingreso + glucosa IV inmediata**; bolo si clínica grave; perfusión continua |
+| **Sintomático leve**, estable y puede alimentarse | **<48 h: 40–49 mg/dL** o **≥48 h: 40–59 mg/dL** | **Gel 40 % 0,5 mL/kg + toma**; glucemia en **30–45 min** |
+| **Sintomático** | **<40 mg/dL**, síntomas persistentes o empeoramiento | **Ingreso + perfusión de glucosa IV** |
+| **Asintomático, 0–4 h** | **<25 mg/dL** | **Gel 40 % 0,5 mL/kg + toma**; repetir en 30–45 min |
+| **Asintomático, 4–24 h** | **<35 mg/dL** | **Gel + toma**; repetir en 30–45 min |
+| **Asintomático, 24–48 h** | **<45 mg/dL** | **Gel + toma**; repetir en 30–45 min |
+| **Asintomático, ≥48 h** | **<60 mg/dL** | Si **<45**: gel + toma; si **45–59**: toma eficaz + confirmación/recontrol en **30–45 min**; investigar si persiste |
 
-**Tratamiento oral:** gel de dextrosa 40 % **0,5 mL/kg** + toma supervisada de leche. Reevaluar a los **30–45 min de terminar la toma**. Si aparece clínica, pasar al manejo sintomático.
-
-Desde las 48 h, si la glucemia es ≤60 mg/dL, comprobar ingesta, repetir o confirmar la glucemia y valorar estudio etiológico si persiste. Individualizar el tratamiento según gravedad y respuesta.
+**Si no consigue alcanzar el objetivo tras alimentación/gel, hay recurrencia o no tolera una toma segura → iniciar glucosa IV.** En valores muy bajos, empeoramiento clínico o imposibilidad de alimentación no prolongar intentos orales.
 
 <a id="objetivos"></a>
-## 2. Definición y objetivos
+## 2. Definición, umbrales y objetivos
 
-Hipoglucemia: glucemia <47 mg/dL (2,6 mmol/L); no es un umbral operativo universal.
+La hipoglucemia neonatal suele definirse por consenso como **<47 mg/dL (2,6 mmol/L)**, pero esa cifra **no equivale a un único umbral de intervención** en todas las horas de vida.
 
-| Situación | Objetivo glucémico |
-|---|---:|
-| Primeras 48 h | ≥50 mg/dL |
-| Después de 48 h | >60 mg/dL |
-| Sospecha de trastorno metabólico o genético | >70 mg/dL |
+| Horas de vida | Valor orientativo de hipoglucemia | Umbral inicial de gel en RN asintomático | Objetivo tras el tratamiento |
+|---|---:|---:|---:|
+| **0–4 h** | <40 mg/dL | <25 mg/dL | ≥50 mg/dL |
+| **4–24 h** | <45 mg/dL | <35 mg/dL | ≥50 mg/dL |
+| **24–48 h** | <50 mg/dL | <45 mg/dL | ≥50 mg/dL |
+| **≥48 h** | <60 mg/dL | <45 mg/dL; **45–59 requiere actuación y control** | ≥60 mg/dL |
 
-Límite superior del objetivo de intervención: 90–100 mg/dL.
-
-- **Transitoria:** resolución durante las primeras 72 h.
-- **Persistente:** después de 72 h, necesidad de glucosa IV durante más de 72 h o requerimiento ≥12 mg/kg/min para mantener glucemia >50 mg/dL.
+- **Transitoria:** aparece durante la adaptación de las primeras 72 horas y se resuelve.
+- **Persistente o sospechosa de patología:** más allá de 72 horas, dependencia de glucosa IV >72 horas, o necesidad de GIR **≥12 mg/kg/min**.
+- **Trastorno hipoglucémico genético conocido o sospechado:** objetivo individualizado, habitualmente **>70 mg/dL**, con Endocrinología Pediátrica.
 
 <a id="cribado"></a>
-## 3. Cribado y monitorización
+## 3. ¿A quién hacer glucemias y cuándo?
 
-Controlar exclusivamente a RN con factores de riesgo o síntomas compatibles. No realizar cribado sistemático al RN sano sin riesgo.
+### Indicaciones de cribado
 
-| Maternos / gestacionales | Neonatales |
-|---|---|
-| Diabetes gestacional o pregestacional | Prematuridad <37 semanas, peso <2.500 g |
-| Hipertensión, preeclampsia, eclampsia | PEG <p10, GEG >p90, CIR |
-| Tóxicos | Gemelo discordante (peso un 10 % menor que el gemelo grande) |
-| Betaagonistas tocolíticos, propranolol, hipoglucemiantes orales | Policitemia, enfermedad hemolítica |
-| Síndromes genéticos conocidos | Hipoxia-isquemia, estrés perinatal, sospecha metabólica o endocrina |
+- **Prematuridad <37 semanas**, PEG (<p10), CIR, GEG (>p90) e hijo de madre diabética.
+- Gemelos con diferencia de peso **>10 %**; enfermedad hemolítica.
+- Hipoxia-isquemia, hipotermia mantenida, sospecha de sepsis y otros cuadros de estrés perinatal.
+- Exposición materna a tóxicos o antecedentes/síndromes que predisponen a hipoglucemia.
+- Signos sugestivos de enfermedad endocrina o metabólica: **micropene, defecto de línea media, hepatomegalia**, etc.
 
-**Síntomas:** irritabilidad, tremulación excesiva, hipotonía patológica, alteración de conciencia, apnea/bradicardia, cianosis, taquipnea, dificultad de alimentación, hipotermia o convulsiones.
+**No medir glucemias rutinarias** en recién nacidos sanos a término, asintomáticos y sin factores de riesgo.
 
-1. Primera toma dentro de la primera hora.
-2. Control 30 min después de la toma; si se retrasa, a los 90–120 min de vida. En caso de síntomas, glucemia inmediata.
-3. Controles pretoma cada 2–3 h durante al menos las primeras 24 h.
-4. Si dos controles >50 mg/dL, espaciar a cada 6 h (o tomas alternas); si no, mantener cada 3 h.
-5. Si algún valor <45 mg/dL, prolongar hasta las 48 h.
+### Horario práctico
 
-Confirmar valores bajos mediante glucosa plasmática de laboratorio antes del tratamiento si es posible, **sin retrasarlo**.
+1. **Primera toma durante la primera hora** de vida.
+2. **Primera glucemia a las 2 h de vida**, tras esa toma. Si la toma se retrasa, medir igualmente. Con síntomas, medir inmediatamente.
+3. Controles **antes de las tomas cada 2–3 h**, especialmente las primeras 24 h.
+4. Si hay **dos controles consecutivos >50 mg/dL**, con ingesta eficaz y sin incidencias, espaciar a **cada 6 h**.
+5. Secuencia orientativa si todo es normal: **2, 6, 12, 18 y 24 horas**. Prolongar controles si hay prematuridad, PEG/CIR, alimentación insuficiente, hipoglucemias previas o necesidad de glucosa IV.
 
-Finalizar los controles cuando se haya completado el periodo de vigilancia indicado, con alimentación eficaz y glucemias pretoma estables en objetivo.
+### Medición y confirmación
+
+El glucómetro permite una decisión rápida, pero es menos preciso con glucemias bajas. En **síntomas o valores que precisan glucosa IV**, enviar muestra plasmática de laboratorio y procesarla con rapidez, **sin retrasar el tratamiento**.
+
+**Signos de alarma:** temblor intenso, irritabilidad, rechazo de alimentación, hipotermia, hipotonía, letargia, cambios de conciencia, cianosis, apnea/bradicardia y convulsiones. Si persisten tras corregir la glucemia, buscar otra causa.
 
 <a id="asintomatico"></a>
-## 4. Hipoglucemia asintomática
+## 4. Manejo del recién nacido asintomático
 
-Por debajo del umbral correspondiente a la edad: gel 40 % + toma supervisada (apartado 6). Control a los 30–45 min.
+En cualquier tramo, si se indica **gel 40 %: 0,5 mL/kg por mucosa bucal, seguido de una toma supervisada** (LM o fórmula; **5–10 mL/kg** si se cuantifica el suplemento). Repetir glucemia **30–45 min tras finalizar la toma**.
 
-| Edad | Glucemia tras gel y toma (mg/dL) | Actuación |
-|---|---|---|
-| 0–4 h | <25 | Iniciar glucosa IV |
-| 0–4 h | 25–40 | Repetir gel + toma; si persiste <40, ingreso y valorar IV |
-| 0–4 h | >40 | Alimentación frecuente y controles pretoma |
-| 4–24 h | <35 | Iniciar glucosa IV |
-| 4–24 h | 35–40 | Repetir gel + toma; si persiste <40, iniciar IV |
-| 4–24 h | 41–45 | Reforzar alimentación, repetir glucemia a los 30–45 min; si persiste baja, valorar glucosa IV según evolución |
-| 4–24 h | >45 | Alimentación frecuente y controles pretoma |
-| 24–48 h | <45 | Repetir gel + toma; si persiste <45, iniciar IV |
-| 24–48 h | ≥45 | Alimentación y controles hasta estabilidad en objetivo |
+| Edad | Glucemia inicial | Glucemia tras gel/toma | Siguiente actuación |
+|---|---|---|---|
+| **0–4 h** | **<25** | **<25** | **Iniciar perfusión IV** (sin bolo habitual si sigue asintomático) |
+| | | **25–39** | Repetir gel + toma |
+| | | **≥40** | Tomas frecuentes y glucemias preprandiales; comprobar objetivo posterior |
+| **4–24 h** | **<35** | **<35** | **Iniciar perfusión IV** |
+| | | **35–44** | Repetir gel + toma |
+| | | **≥45** | Continuar alimentación y vigilancia hasta objetivo |
+| **24–48 h** | **<45** | **<45** | Repetir gel + toma; si vuelve a ser <45, **ingreso y glucosa IV** |
+| | | **≥45** | Continuar controles hasta ≥50 |
+| **≥48 h** | **<45** | **<45** | **Ingreso, glucosa IV y valoración etiológica** si persiste |
+| | | **45–59** | Alimentación y control en 30–45 min; si sigue <60, **evaluar persistencia e indicar glucosa IV según evolución** |
+| **≥48 h** | **45–59** | Tras toma sigue <60 | Confirmar en plasma; revisar ingesta y **no cerrar el seguimiento**; iniciar IV si no mantiene ≥60 |
 
-**Escalada a glucosa IV:** si persiste glucemia <40 mg/dL durante las primeras 24 h o <45 mg/dL entre las 24 y 48 h tras tres tomas o cinco dosis de gel, valorar ingreso e iniciar perfusión IV según respuesta. Iniciar antes si cumple los criterios de tratamiento IV de la tabla o aparece clínica.
-
-Mantener alimentación y controles pretoma hasta alcanzar los objetivos glucémicos por edad.
+**Límite del manejo oral:** si se precisa un **tercer gel consecutivo o cinco dosis totales**, ingresar y valorar glucosa IV. **No prolongar el gel** ante cifras muy bajas, mala perfusión, incapacidad para alimentarse o aparición de síntomas.
 
 <a id="sintomatico"></a>
-## 5. Hipoglucemia sintomática
+## 5. Manejo del recién nacido sintomático
 
-| Presentación durante las primeras 48 h | Actuación |
+| Situación | Pauta inmediata |
 |---|---|
-| Clínica leve (irritabilidad o tremulación leve), glucemia 40–50 mg/dL y toma segura | Gel + toma. Control en 30–45 min; si persiste <45 mg/dL, ingreso y glucosa IV |
-| Glucemia <40 mg/dL con síntomas | Ingreso y glucosa IV |
-| Clínica grave con hipoglucemia | Glucosa IV inmediata, bolo y perfusión según apartado 7 |
-| Glucemia >50 mg/dL con síntomas | Investigar otras causas sin demorar estabilización |
+| **Síntomas leves y alimentación segura:** 40–49 mg/dL antes de 48 h; 40–59 mg/dL desde 48 h | **Gel 40 % 0,5 mL/kg + toma supervisada.** Glucemia a los **30–45 min** |
+| Tras gel, síntomas persistentes o glucemia **<50 mg/dL** antes de 48 h / **<60 mg/dL** desde 48 h | **Ingreso y glucosa IV** |
+| **Glucemia <40 mg/dL con síntomas**, o incapacidad para alimentarse | **Ingreso y perfusión IV de glucosa**, sin depender de más tomas o gel |
+| **Convulsiones, alteración de conciencia, apnea o clínica grave** | **ABC + SG10 % 2 mL/kg IV en 5–15 min + perfusión 5–8 mg/kg/min** |
 
-Si persisten síntomas con glucemia corregida, reevaluar otras etiologías. No administrar alimento por vía oral si el nivel de conciencia o la situación clínica no lo permiten.
-
-En clínica grave, no demorar acceso vascular para administrar gel. Mientras se obtiene acceso, valorar medidas puente según situación clínica y el apartado de tratamiento especializado.
+Si no existe vía venosa accesible de inmediato en un cuadro grave, continuar obteniéndola y consultar **glucagón de rescate** en el apartado 11. Vigilar la posible coexistencia de sepsis, hipoxia o trastorno metabólico.
 
 <a id="gel"></a>
-## 6. Gel de dextrosa al 40 %
+## 6. Gel de dextrosa al 40 %: dosis y administración
 
 <div class="dose-card" markdown="1">
 
-**0,5 mL/kg = 200 mg/kg de glucosa** por mucosa bucal, seguido de una toma de leche, preferentemente materna.
+**Dextrosa 40 %: 0,5 mL/kg por vía bucal = 200 mg/kg**, seguida **inmediatamente de alimentación**.
 
 </div>
 
-Aplicar sobre la cara interna de la mejilla y masajear suavemente. Administrar toma supervisada (si se cuantifica, **5–10 mL/kg** de leche materna o fórmula de inicio). Control a los 30–45 min tras completar alimentación.
+1. Medir el volumen con jeringa oral. Con guantes, secar suavemente la mucosa interna de ambas mejillas.
+2. Dividir la dosis en **2–4 porciones** y aplicarlas alternando las mejillas, con masaje suave.
+3. Ofrecer una **toma eficaz** inmediatamente después (LM, leche extraída o fórmula).
+4. **Controlar glucemia a los 30–45 min** de acabar la toma y seguir el algoritmo del apartado 4 o 5.
 
-| Peso | Gel 40 % | Leche (si volumen cuantificado) |
-|---:|---:|---:|
-| 2 kg | 1 mL | 10–20 mL |
-| 2,5 kg | 1,25 mL | 12,5–25 mL |
-| 3 kg | 1,5 mL | 15–30 mL |
-| 3,5 kg | 1,75 mL | 17,5–35 mL |
-| 4 kg | 2 mL | 20–40 mL |
+| Peso | Gel 40 % | Leche, si suplemento cuantificado de 5–10 mL/kg |
+|---|---:|---:|
+| 2 kg | **1 mL** | 10–20 mL |
+| 2,5 kg | **1,25 mL** | 12,5–25 mL |
+| 3 kg | **1,5 mL** | 15–30 mL |
+| 3,5 kg | **1,75 mL** | 17,5–35 mL |
+| 4 kg | **2 mL** | 20–40 mL |
 
-No utilizar como profilaxis sin hipoglucemia documentada ni como sustituto del tratamiento IV indicado.
+**El gel no sustituye la alimentación ni la glucosa IV** en un RN con indicación de perfusión. Mantener el producto en las condiciones de conservación indicadas para su presentación.
 
 <a id="iv"></a>
-## 7. Glucosa intravenosa: tratamiento y controles
+## 7. Glucosa intravenosa: qué pautar y cómo ajustarla
 
-| Parámetro | Pauta |
+### Indicaciones
+
+Hipoglucemia con clínica grave o síntomas no resueltos; glucemia persistentemente baja tras gel/tomas; incapacidad para alimentarse; recurrencia o sospecha patológica.
+
+| Situación | Aporte inicial de glucosa (GIR) |
 |---|---|
-| Bolo (hipoglucemia con clínica grave) | SG10 % 2 mL/kg en 5–15 min |
-| Asintomático / clínica leve que requiere IV | Perfusión continua, sin bolo de rutina |
-| Perfusión inicial del algoritmo sintomático | 5–8 mg/kg/min |
-| Ajuste según objetivo | Incrementos de 1 mg/kg/min si no alcanza objetivo |
-| Control tras inicio y ajustes | 30–45 min |
-| Máximo del algoritmo inicial | 12 mg/kg/min; valorar otras intervenciones |
-| Concentración por vía periférica | Máximo 12,5 % |
-| Concentraciones superiores | Vía central |
+| RN **asintomático** que requiere IV | **4–6 mg/kg/min**, sin bolo de rutina |
+| **CIR/PEG** que requiere IV | **5–7 mg/kg/min** |
+| RN **sintomático** que requiere IV | **5–8 mg/kg/min** |
+| **Síntomas graves** | **Bolo SG10 % 2 mL/kg IV en 5–15 min**, seguido sin interrupción de perfusión continua |
 
-Continuar alimentación enteral si es segura. Comprobar vía, bomba, concentración y balance hídrico total antes de aumentar aportes.
+**Primer control a los 30–45 minutos** de iniciar la perfusión y tras cada ajuste de GIR. Si no alcanza el objetivo:
+
+1. Revisar **vía, bomba, concentración y velocidad prescrita/real**.
+2. **Aumentar GIR** de forma escalonada (por ejemplo, **1 mg/kg/min por ajuste**) según glucemia y aporte hídrico permitido.
+3. Repetir glucemia en **30–45 min**. No sustituir la perfusión con bolos repetidos.
+4. Si requiere **≥12 mg/kg/min** o permanece refractario, obtener muestra crítica, consultar centro de referencia y planificar terapéutica especializada.
+
+**Concentraciones de glucosa:** según el esquema del documento, **máximo SG12,5 % por vía periférica** y **SG25 % por vía central**. Si la velocidad necesaria implica demasiado volumen, **aumentar concentración y adecuar el acceso**, no sobrecargar de líquidos.
+
+### Tabla de aporte según solución
 
 | GIR (mg/kg/min) | SG10 % (mL/kg/día) | SG12,5 % (mL/kg/día) | SG15 % (mL/kg/día; central) |
 |---:|---:|---:|---:|
-| 5 | 72 | 57,6 | 48 |
-| 6 | 86,4 | 69,12 | 57,6 |
-| 7 | 100,8 | 80,64 | 67,2 |
-| 8 | 115,2 | 92,16 | 76,8 |
-| 9 | 129,6 | 103,68 | 86,4 |
-| 10 | 144 | 115,2 | 96 |
-| 11 | 158,4 | 126,72 | 105,6 |
-| 12 | 172,8 | 138,24 | 115,2 |
+| **4** | 57,6 | 46,1 | 38,4 |
+| **5** | 72 | 57,6 | 48 |
+| **6** | 86,4 | 69,1 | 57,6 |
+| **7** | 100,8 | 80,6 | 67,2 |
+| **8** | 115,2 | 92,2 | 76,8 |
+| **10** | 144 | 115,2 | 96 |
+| **12** | 172,8 | 138,2 | 115,2 |
 
-### Retirada de la perfusión
+**Fórmula:** GIR (mg/kg/min) = concentración de SG (%) × mL/kg/día ÷ 144.
 
-Con ingesta eficaz y glucemias estables en objetivo, reducir progresivamente el aporte IV con controles tras cada ajuste y antes de las tomas. Si reaparece hipoglucemia, restablecer el último aporte eficaz y reevaluar. Controlar glucemia a los 30–45 minutos de cada reducción y antes de la siguiente toma; continuar el descenso solo si permanece en objetivo.
+**Ejemplo de guardia:** RN de **3 kg**, GIR **6 mg/kg/min** con **SG10 %** → **10,8 mL/h**. Si precisa bolo por síntomas graves → **SG10 % 6 mL IV en 5–15 min**, seguido de perfusión continua. Calcular el **aporte hídrico total**.
+
+<a id="destete"></a>
+## 8. Controles y destete de la glucosa IV
+
+| Cuándo | Qué comprobar | Acción |
+|---|---|---|
+| **30–45 min** tras gel + toma | Glucemia y síntomas | Escalar si no alcanza objetivo |
+| **30–45 min** tras bolo, inicio o ajuste de GIR | Glucemia | Ajustar perfusión |
+| Con perfusión IV estabilizada | Glucemias antes de las tomas, diuresis, ingesta y balance | Mantener GIR eficaz |
+| Tras **6–9 h en objetivo** | Glucemia estable, tomas eficaces | Iniciar descenso de perfusión |
+
+### Cómo retirar la perfusión
+
+1. Confirmar **6–9 h de estabilidad** glucémica con alimentación eficaz.
+2. Reducir el **aporte de glucosa aproximadamente un 20 % por escalón** (ajustar la bomba manteniendo el balance total).
+3. Repetir glucemia **a los 30–45 min del ajuste** y **antes de la siguiente toma**.
+4. Si continúa en objetivo, repetir el descenso aproximadamente **cada 3 h**, con tomas y glucemias preprandiales.
+5. Si reaparece hipoglucemia, **restablecer la última GIR eficaz**, tratar según síntomas y reconsiderar el destete.
+
+**No suspender bruscamente** una perfusión de la que dependa el control glucémico.
 
 <a id="calculadora"></a>
-## 8. Calculadora de aportes de glucosa
+## 9. Calculadora de aportes de glucosa
 
 <div class="clinical-card" id="hg-gir-card">
   <p><strong>Calcular ritmo de perfusión</strong></p>
@@ -192,7 +226,7 @@ Con ingesta eficaz y glucemias estables en objetivo, reducir progresivamente el 
 - Ejemplo: 3 kg, GIR 6, SG10 % → **10,8 mL/h** (86,4 mL/kg/día).
 
 <a id="preparacion"></a>
-## 9. Preparación de soluciones glucosadas
+## 10. Preparación de soluciones glucosadas
 
 Mezclar SG10 % y SG50 % para obtener un volumen final y una concentración intermedia.
 
@@ -232,7 +266,7 @@ Realizar preparación aséptica según procedimiento local, etiquetar concentrac
     }
     if(c>12.5&&a!=='central'){out.textContent='Concentración incompatible con acceso periférico. Seleccionar vía central o reducir concentración.';return;}
     const v=144*g/c,r=6*w*g/c;
-    out.textContent='Ritmo: '+fmt(r)+' mL/h | '+fmt(v)+' mL/kg/día | '+fmt(v*w)+' mL/día. Gel 40 %: '+fmt(w*.5)+' mL; bolo SG10 % (solo si indicado): '+fmt(w*2)+' mL.'+(g>8?' Requerimiento elevado: valorar estudio etiológico.':'');
+    out.textContent='Ritmo: '+fmt(r)+' mL/h | '+fmt(v)+' mL/kg/día | '+fmt(v*w)+' mL/día. Comprobar aporte hídrico total y el resto de glucosa administrada.';
   }
   function mix(){
     const out=byId('hg-mix-result');if(!out)return;
@@ -246,65 +280,52 @@ Realizar preparación aséptica según procedimiento local, etiquetar concentrac
 })();
 </script>
 
+
 <a id="persistente"></a>
-## 10. Hipoglucemia persistente y escalada asistencial
+## 11. Hipoglucemia persistente, muestra crítica y tratamiento especializado
 
-Estudio etiológico ante:
+**Sospechar patología subyacente** ante persistencia >72 h, necesidad de glucosa IV >72 h, **GIR ≥12 mg/kg/min**, hipoglucemia grave/recurrente sin factor de riesgo evidente o signos de enfermedad endocrino-metabólica.
 
-- Persistencia >72 h o perfusión IV prolongada.
-- GIR ≥12 mg/kg/min.
-- Hipoglucemia grave sin factores de riesgo ni otra causa explicativa.
-- Micropene, defecto de línea media, hepatomegalia o antecedentes familiares de hipoglucemia genética, muerte neonatal inexplicada o retraso psicomotor.
+Una evaluación etiológica más extensa puede ser necesaria si persiste hasta los **7 días**, pero **no esperar una semana** para estudiar hipoglucemias graves, recurrentes o de difícil control.
 
-### Muestra crítica
+### Muestra crítica: obtener durante el episodio
 
-Durante el episodio y antes de corregirlo si es posible, sin demorar el tratamiento. Obtener la muestra con glucemia plasmática <50 mg/dL o capilar <40 mg/dL.
+Con glucemia baja (preferiblemente plasmática **<50 mg/dL**), extraer **antes de corregir si puede hacerse inmediatamente; nunca retrasar el rescate**.
 
-| Pruebas iniciales | Determinaciones hormonales |
+| Sangre | Orina |
 |---|---|
-| Glucosa plasmática, bicarbonato, lactato, beta-hidroxibutirato, ácidos grasos libres | Insulina, cortisol, ACTH, GH |
+| Glucosa plasmática, insulina, péptido C, β-hidroxibutirato, ácidos grasos libres, bicarbonato y lactato | Cuerpos cetónicos, sustancias reductoras y ácidos orgánicos |
+| Cortisol, ACTH, GH y T4 según sospecha; ampliar estudio metabólico según evolución | Recoger la muestra coincidiendo con el episodio cuando sea posible |
 
-La evaluación etiológica de formas persistentes se interpreta tras las 72 h (en ocasiones hasta 7 días), por el solapamiento con la adaptación transicional. No retrasar el estudio urgente cuando haya signos graves o sospecha patológica.
+Pedir **valoración de Endocrinología Pediátrica** y contactar con el centro neonatal de referencia si requiere GIR ≥12, tiene compromiso neurológico o necesita soporte no disponible.
 
-| Patrón orientativo | Posible etiología |
-|---|---|
-| Sin acidemia, cetonas y AGL bajos | Hiperinsulinismo, hipoglucemia transitoria, hipopituitarismo |
-| Sin acidemia, cetonas bajas y AGL elevados | Defecto de oxidación de ácidos grasos |
-| Acidemia y lactato elevado | Defecto de gluconeogénesis |
-| Acidemia y cetonas elevadas | Glucogenosis, déficit de GH o cortisol |
+### Si la vía venosa se retrasa: glucagón de rescate
 
-### Criterios de consulta y traslado
+**Glucagón 200 microgramos/kg (0,2 mg/kg) IM, máximo 1 mg por dosis**, en hipoglucemia grave mientras se consigue vía IV. La evidencia de utilidad es menor en RN muy prematuros o PEG/CIR con escasas reservas hepáticas.
 
-- GIR >8 mg/kg/min para mantener normoglucemia: considerar hiperinsulinismo y solicitar valoración especializada precoz.
-- GIR ≥12 mg/kg/min, refractariedad, necesidad de tratamiento especializado o soporte no disponible: contactar con centro de referencia para estabilización y traslado según circuito local.
+**Preparación GlucaGen HypoKit 1 mg:** reconstituir el vial con **1 mL de disolvente** → **1 mg/mL**. A esta concentración administrar **0,2 mL/kg IM (máx. 1 mL)**. Por ejemplo, **3 kg → 0,6 mL IM**. Comprobar la glucemia después del rescate y continuar la obtención de acceso IV; **no sustituye la perfusión de glucosa**.
 
-### Tratamiento especializado
+### Hipoglucemia refractaria o hiperinsulinismo
 
-Ante hipoglucemia refractaria con aportes de 12 mg/kg/min, obtener muestras diagnósticas si procede y solicitar valoración especializada para decidir tratamiento:
-
-| Fármaco | Pauta de referencia |
-|---|---|
-| Glucagón | 20–30 microgramos/kg IM, SC o IV lenta en 1 min; máximo 1 mg en hipoglucemia aguda grave/refractaria |
-| Glucagón en perfusión | 10–20 microgramos/kg/h |
-| Diazóxido | 5–15 mg/kg/día; riesgo de retención hídrica e hipertensión pulmonar |
-| Hidrocortisona | No utilizar de forma empírica para la hipoglucemia refractaria ni para el hiperinsulinismo. Si existe sospecha fundada de insuficiencia suprarrenal, aplicar la pauta específica correspondiente. |
-
-El efecto del glucagón depende de las reservas hepáticas de glucógeno; evitar en PEG/CIR y prematuros. Tratamiento especializado con monitorización de efectos adversos.
+- **Diazóxido:** ante hiperinsulinismo diagnosticado, dosis de referencia **5–15 mg/kg/día por vía oral**, repartida cada 8–12 h y ajustada por el equipo especialista. Vigilar retención de líquidos, hemograma y **signos de hipertensión pulmonar**.
+- **Hidrocortisona:** reservar para **déficit de cortisol o indicación endocrinológica específica**; los corticoides no son tratamiento rutinario del hiperinsulinismo.
+- Glucagón en perfusión u otros fármacos: tratamiento especializado con monitorización estrecha.
 
 <a id="alta"></a>
-## 11. Criterios de alta
+## 12. Criterios para finalizar controles y alta
 
-- RN clínicamente estable, con ingesta oral eficaz.
-- Glucemias pretoma >50 mg/dL antes de 48 h y >60 mg/dL después de 48 h durante 2–3 ciclos ayuno-ingesta.
-- Si recibió glucosa IV: después de 48 h de vida, glucemias pretoma >70 mg/dL durante 9–12 h exclusivamente con ingesta oral.
-- Si sospecha de hipoglucemia persistente, completar evaluación y plan especializado antes del alta.
+- RN clínicamente estable, sin síntomas y con **alimentación eficaz**.
+- Glucemias **preprandiales en objetivo** (≥50 mg/dL antes de 48 h; ≥60 mg/dL a partir de 48 h) durante **al menos dos controles adicionales** después de normalizarse, respetando la vigilancia propia del grupo de riesgo.
+- Si requirió glucosa IV: comprobar glucemias en objetivo durante las tomas **tras retirar la perfusión**, sin aporte IV, antes del alta.
+- Si sospecha hipoglucemia persistente/hiperinsulinismo: completar estudio, establecer objetivos y seguimiento especializado; **no aplicar criterios ordinarios de alta**.
 
 <a id="bibliografia"></a>
-## 12. Bibliografía y revisión
+## 13. Bibliografía
 
-1. **Galve Pradel Z, Serrano Viñuales I, Subirón Ortego R.** Hipoglucemia neonatal transitoria y persistente. En: *Protocolos de la Sociedad Española de Neonatología*. SENeo; junio 2023. Capítulo 3.35, pp. 336–341; tabla 1 p. 337, figura 1 p. 338, tabla 2 p. 339. **Fuente principal.**
-2. De Leon DD et al. International Guidelines for the Diagnosis and Management of Hyperinsulinism. *Horm Res Paediatr*. 2024;97:279–298. [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/). Fuente complementaria para sospecha de hiperinsulinismo y precauciones terapéuticas.
-
-3. Canadian Paediatric Society. [The screening and management of newborns at risk for low blood glucose](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose). Actualización: 28 de marzo de 2025.
-
-**Revisión documental:** 2 de diciembre de 2026. **Validación clínica local:** no realizada.
+1. **García Ordóñez A, Frías García E, Alonso M.** *Hipoglucemia neonatal*. Protocolo clínico, abril de 2026, 12 páginas. **Referencia principal** para los umbrales por horas de vida, gel de dextrosa, tratamiento IV, controles y destete.
+2. **Galve Pradel Z, Serrano Viñuales I, Subirón Ortego R.** Hipoglucemia neonatal transitoria y persistente. En: *Protocolos de la Sociedad Española de Neonatología*. SENeo; 2023.
+3. **Riaza Gómez M, Jimeno Ruiz S, Ortiz Movilla R (coords.).** *Guía farmacoterapéutica neonatal*. Segurneo; 2025. Monografías: glucagón, diazóxido e hidrocortisona.
+4. **Safer Care Victoria.** [Hypoglycaemia in neonates](https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/hypoglycaemia-in-neonates). Actualización 2024. Dosis de rescate de glucagón y monitorización.
+5. **NeoMED / Australasian Neonatal Medicines Formulary.** [Glucagon — Standard Concentration (Newborn Use Only)](https://www.anmfonline.org/wp-content/uploads/2026/02/Glucagon-Standard-concentration_ANMFv1.1_20260416-1.pdf). Dosis máxima de glucagón 1 mg.
+6. **International Hyperinsulinism Guidelines Group.** [International Guidelines for the Diagnosis and Management of Hyperinsulinism](https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/). *Horm Res Paediatr.* 2024;97:279–298. Manejo especializado de hiperinsulinismo.
+7. **Canadian Paediatric Society.** [The screening and management of newborns at risk for low blood glucose](https://cps.ca/en/documents/position/newborns-at-risk-for-low-blood-glucose). Actualización 2025.
